@@ -1,0 +1,14 @@
+{
+  "updatedAt": "",
+  "movies": [
+    {
+      "title": "（示例）电影名称",
+      "releaseDate": "2027-01-01",
+      "genre": "剧情",
+      "region": "中国大陆",
+      "summary": "这是示例占位卡片。后续电影资讯会自动更新到 movies.json，这条示例会被替换或删除。",
+      "sourceName": "",
+      "sourceUrl": ""
+    }
+  ]
+}

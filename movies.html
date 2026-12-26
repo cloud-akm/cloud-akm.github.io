@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影 · 云云的小站</title>
+<meta name="description" content="电影资讯与上映提醒">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f4ef;color:#26221c}
+header{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;padding:34px 16px 26px;text-align:center}
+header h1{margin:0;font-size:32px;letter-spacing:2px}header p{margin:10px 0 0;opacity:.92;font-size:15px;line-height:1.7}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e7dfd2;border-radius:16px;padding:18px;box-shadow:0 2px 8px rgba(90,60,30,.06)}
+a.mod{display:block;text-decoration:none;color:inherit;transition:transform .15s}
+a.mod:hover{transform:translateY(-3px)}
+.mod .ico{font-size:34px}.mod h2{margin:10px 0 6px;font-size:20px}.mod p{margin:0;color:#665c4d;font-size:14px;line-height:1.7}
+.date{color:#8a7a63;font-size:13px}h2.t{margin:6px 0 8px;font-size:20px;line-height:1.45}
+.sum{color:#665c4d;font-size:14px;line-height:1.75}.body{font-size:15px;line-height:1.9;white-space:pre-wrap;margin-top:10px}
+.tag{display:inline-block;background:#f3ede2;border-radius:6px;padding:3px 9px;font-size:12px;color:#665c4d;margin:0 6px 6px 0}
+button{border:1px solid #ddd3c4;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;color:#b3392e;font-weight:700}
+.empty{text-align:center;color:#8a7a63;padding:48px 0;line-height:1.9}
+.poster{height:150px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:44px;margin-bottom:12px}
+.src{font-size:13px}.src a{color:#b3392e}
+footer{text-align:center;color:#8a7a63;font-size:13px;padding:28px 16px 40px;line-height:1.8}
+@media(max-width:640px){.grid{grid-template-columns:1fr}header h1{font-size:26px}}
+
+nav.topnav{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dfd2}
+nav.topnav .in{max-width:1080px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:14px;overflow-x:auto;scrollbar-width:none}
+nav.topnav .in::-webkit-scrollbar{display:none}
+nav.topnav .logo{font-weight:800;color:#b3392e;font-size:17px;text-decoration:none;white-space:nowrap}
+nav.topnav a.nl{color:#4a4234;text-decoration:none;font-size:15px;white-space:nowrap;padding:4px 2px}
+nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e}
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl on" href="movies.html">电影</a><a class="nl" href="about.html">关于</a></div></nav>
+<header><h1>🎬 电影</h1><p>新片资讯 · 上映提醒 · 观影记录</p></header>
+<div class="wrap"><p class="date" id="stamp" style="text-align:center"></p><div id="list"><div class="empty">加载中…</div></div></div>
+<footer>云云的小站<br>慢慢更新，认真生活。</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const grads=['linear-gradient(135deg,#2c3e50,#4ca1af)','linear-gradient(135deg,#8e2de2,#ff6a00)','linear-gradient(135deg,#134e5e,#71b280)','linear-gradient(135deg,#cb2d3e,#ef473a)','linear-gradient(135deg,#1a2a6c,#b21f1f)','linear-gradient(135deg,#3a1c71,#d76d77)'];
+fetch('movies.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ const items=(d.movies||[]).slice().sort((a,b)=>(a.releaseDate||'9999').localeCompare(b.releaseDate||'9999'));
+ document.getElementById('stamp').textContent=d.updatedAt?('资讯更新时间：'+d.updatedAt):'';
+ if(!items.length){document.getElementById('list').innerHTML='<div class="empty">暂时没有电影资讯，敬请期待。</div>';return}
+ document.getElementById('list').innerHTML='<div class="grid">'+items.map((m,i)=>`
+  <article class="card"><div class="poster" style="background:${grads[i%grads.length]}">🎬</div>
+  <h2 class="t">${esc(m.title)}</h2>
+  <div class="date">${m.releaseDate?'上映：'+esc(m.releaseDate):''}${m.genre?' · '+esc(m.genre):''}${m.region?' · '+esc(m.region):''}</div>
+  <div class="sum" style="margin-top:8px">${esc(m.summary)}</div>
+  ${m.sourceUrl?'<p class="src"><a href="'+esc(m.sourceUrl)+'" target="_blank" rel="noopener">来源：'+esc(m.sourceName||'查看详情')+'</a></p>':''}
+  </article>`).join('')+'</div>';
+}).catch(()=>{document.getElementById('list').innerHTML='<div class="empty">内容加载失败，可能是网络问题，请刷新重试。<br>如果直接双击本地文件打开，浏览器会拦截读取数据文件，请通过网站地址访问。</div>'});
+
+</script>
+</body>
+</html>
