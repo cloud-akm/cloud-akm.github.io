@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的收藏 · 云云的小站</title>
+<meta name="description" content="云云的私人收藏">
+<meta name="robots" content="noindex,nofollow">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f4ef;color:#26221c}
+header{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;padding:34px 16px 26px;text-align:center}
+header h1{margin:0;font-size:32px;letter-spacing:2px}header p{margin:10px 0 0;opacity:.92;font-size:15px;line-height:1.7}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 14px}
+.card{background:#fff;border:1px solid #e7dfd2;border-radius:16px;padding:18px;box-shadow:0 2px 8px rgba(90,60,30,.06)}
+.date{color:#8a7a63;font-size:13px}h2.t{margin:6px 0 8px;font-size:20px;line-height:1.45}
+h2.t a{color:#26221c;text-decoration:none}
+h2.t a:hover{color:#b3392e}
+.sum{color:#665c4d;font-size:14px;line-height:1.75}.body{font-size:15px;line-height:1.9;white-space:pre-wrap;margin-top:10px}
+.tag{display:inline-block;background:#f3ede2;border-radius:6px;padding:3px 9px;font-size:12px;color:#665c4d;margin:0 6px 6px 0}
+button{border:1px solid #ddd3c4;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;color:#b3392e;font-weight:700}
+.empty{text-align:center;color:#8a7a63;padding:48px 0;line-height:1.9}
+footer{text-align:center;color:#8a7a63;font-size:13px;padding:28px 16px 40px;line-height:1.8}
+@media(max-width:640px){header h1{font-size:26px}}
+
+nav.topnav{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dfd2}
+nav.topnav .in{max-width:1080px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:14px;overflow-x:auto;scrollbar-width:none}
+nav.topnav .in::-webkit-scrollbar{display:none}
+nav.topnav .logo{font-weight:800;color:#b3392e;font-size:17px;text-decoration:none;white-space:nowrap}
+nav.topnav a.nl{color:#4a4234;text-decoration:none;font-size:15px;white-space:nowrap;padding:4px 2px}
+nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e}
+
+.tabs2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs2 button{padding:9px 18px;font-size:15px}
+.tabs2 button.on{background:#b3392e;color:#fff;border-color:#b3392e}
+.search{width:100%;padding:12px 14px;border:1px solid #ddd3c4;border-radius:999px;font-size:15px;font-family:inherit;background:#fff;margin-bottom:14px;color:#26221c}
+.art{margin-bottom:14px}
+.url{font-size:13px;color:#8a7a63;word-break:break-all;margin-top:8px}
+.updated{text-align:center;color:#8a7a63;font-size:13px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl" href="movies.html">电影</a><a class="nl" href="resources.html">资源</a><a class="nl" href="guestbook.html">留言</a><a class="nl" href="about.html">关于</a></div></nav>
+<header><h1>⭐ 我的收藏</h1><p>自己存的链接和备注，只有我能看</p></header>
+<div class="wrap" id="gate"><div class="card" style="max-width:380px;margin:40px auto;text-align:center">
+<div style="font-size:40px">🔒</div><h2 class="t">收藏已上锁</h2>
+<p class="sum">请输入密码查看</p>
+<input id="pw" type="password" inputmode="numeric" placeholder="密码" style="width:100%;padding:12px;border:1px solid #ddd3c4;border-radius:10px;font-size:16px;text-align:center;margin:12px 0">
+<button id="unlock" style="width:100%;padding:12px;background:#b3392e;color:#fff;border:none">解锁</button>
+<p id="err" class="sum" style="color:#b3392e;min-height:20px"></p></div></div>
+<div class="wrap" id="content" style="display:none">
+<p style="text-align:right;margin:0 0 12px"><a href="admin.html?tab=favorites" style="color:#b3392e;font-weight:700;text-decoration:none;font-size:15px">✏️ 添加收藏</a></p>
+<input class="search" id="q" type="search" placeholder="🔍 搜索标题或备注…">
+<div class="tabs2" id="tags"></div>
+<p class="updated" id="updated"></p>
+<div id="list"><div class="empty">加载中…</div></div>
+</div>
+<footer>云云的小站<br>慢慢更新，认真生活。</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let items=[],tag='all',kw='';
+
+function renderTags(){
+ const tags=[...new Set(items.map(e=>(e.tag||'').trim()).filter(Boolean))];
+ const box=document.getElementById('tags');
+ if(!tags.length){box.innerHTML='';return}
+ box.innerHTML='<button data-tag="all"'+(tag==='all'?' class="on"':'')+'>全部</button>'+
+  tags.map(t=>'<button data-tag="'+esc(t)+'"'+(tag===t?' class="on"':'')+'>'+esc(t)+'</button>').join('');
+}
+
+function render(){
+ const list=items.filter(e=>(tag==='all'||(e.tag||'').trim()===tag)&&
+  (!kw||((e.title||'')+' '+(e.note||'')).toLowerCase().includes(kw)));
+ if(!items.length){document.getElementById('list').innerHTML='<div class="empty">还没有收藏。点右上角「✏️ 添加收藏」，把想存的链接加进来吧。</div>';return}
+ if(!list.length){document.getElementById('list').innerHTML='<div class="empty">没有符合条件的收藏，换个关键词或标签试试。</div>';return}
+ document.getElementById('list').innerHTML=list.map(e=>`
+  <article class="card art">
+  <div class="date">${esc(e.date)}${e.tag?' <span class="tag">'+esc(e.tag)+'</span>':''}</div>
+  <h2 class="t"><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title||e.url)} ↗</a></h2>
+  ${e.note?'<div class="body">'+esc(e.note)+'</div>':''}
+  <div class="url">${esc(e.url)}</div>
+  </article>`).join('');
+}
+
+document.getElementById('tags').addEventListener('click',ev=>{
+ const btn=ev.target.closest('button[data-tag]');if(!btn)return;
+ tag=btn.dataset.tag;
+ renderTags();render();
+});
+document.getElementById('q').addEventListener('input',ev=>{kw=ev.target.value.trim().toLowerCase();render()});
+
+function loadFavorites(){
+fetch('favorites.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ items=(d.items||[]).slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ if(d.updated&&items.length)document.getElementById('updated').textContent='最后更新：'+d.updated+' · 共 '+items.length+' 条收藏';
+ renderTags();render();
+}).catch(()=>{document.getElementById('list').innerHTML='<div class="empty">内容加载失败，可能是网络问题，请刷新重试。<br>如果直接双击本地文件打开，浏览器会拦截读取数据文件，请通过网站地址访问。</div>'});
+}
+const HASH='ac5be62a6bb64d1079f157bad8855d7820037144dcd8d6c49cd65acebcb15718';
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function openFavorites(){document.getElementById('gate').style.display='none';document.getElementById('content').style.display='block';loadFavorites()}
+if(sessionStorage.getItem('diary-ok')==='1')openFavorites();
+async function tryUnlock(){const v=document.getElementById('pw').value;if(await sha(v)===HASH){sessionStorage.setItem('diary-ok','1');openFavorites()}else{document.getElementById('err').textContent='密码不对，再试一次'}}
+document.getElementById('unlock').addEventListener('click',tryUnlock);
+document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')tryUnlock()});
+</script>
+</body>
+</html>

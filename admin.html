@@ -52,7 +52,7 @@ code{background:#f3ede2;border-radius:5px;padding:1px 6px;font-size:13px}
 </head>
 <body>
 <nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl" href="movies.html">电影</a><a class="nl" href="resources.html">资源</a><a class="nl" href="guestbook.html">留言</a><a class="nl" href="about.html">关于</a></div></nav>
-<header><h1>✏️ 写作后台</h1><p>写日记、记心得、发资源，保存后直接发布到网站</p></header>
+<header><h1>✏️ 写作后台</h1><p>写日记、记心得、发资源、存收藏，保存后直接发布到网站</p></header>
 
 <div class="wrap" id="gate"><div class="card" style="max-width:380px;margin:40px auto;text-align:center">
 <div style="font-size:40px">🔒</div><h2 class="t">后台已上锁</h2>
@@ -83,6 +83,7 @@ code{background:#f3ede2;border-radius:5px;padding:1px 6px;font-size:13px}
 <button id="tabDiary" class="on">📔 日记</button>
 <button id="tabNotes">💡 心得</button>
 <button id="tabResources">🧰 资源</button>
+<button id="tabFavorites">⭐ 收藏</button>
 </div>
 
 <div class="card">
@@ -97,8 +98,14 @@ code{background:#f3ede2;border-radius:5px;padding:1px 6px;font-size:13px}
 <input type="text" id="fMood" placeholder="比如：开心 / 平静 / 有点累（可不填）"></div>
 <div id="summaryWrap" style="display:none"><label for="fSummary">摘要</label>
 <input type="text" id="fSummary" placeholder="一句话摘要，显示在列表里"></div>
-<label for="fContent">正文</label>
-<textarea id="fContent" placeholder="想写什么就写什么…"></textarea>
+<div id="contentWrap"><label for="fContent">正文</label>
+<textarea id="fContent" placeholder="想写什么就写什么…"></textarea></div>
+<div id="favWrap" style="display:none"><label for="fUrl">链接</label>
+<input type="url" id="fUrl" placeholder="https://…">
+<label for="fNote">备注</label>
+<textarea id="fNote" placeholder="为什么收藏它、有什么用…（可不填）" style="min-height:90px"></textarea>
+<label for="fTag">标签</label>
+<input type="text" id="fTag" placeholder="比如：工具 / 教程 / 游戏（可不填）"></div>
 <div id="linkWrap" style="display:none"><label for="fLink">链接（官网/来源，可不填）</label>
 <input type="url" id="fLink" placeholder="https://…">
 <label for="fLinkText">链接文字</label>
@@ -119,11 +126,11 @@ code{background:#f3ede2;border-radius:5px;padding:1px 6px;font-size:13px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const REPO='cloud-akm/cloud-akm.github.io';
-const FILES={diary:{path:'diary.json',key:'entries',label:'日记'},notes:{path:'notes.json',key:'notes',label:'心得'},resources:{path:'resources.json',key:'items',label:'资源'}};
+const FILES={diary:{path:'diary.json',key:'entries',label:'日记'},notes:{path:'notes.json',key:'notes',label:'心得'},resources:{path:'resources.json',key:'items',label:'资源'},favorites:{path:'favorites.json',key:'items',label:'收藏'}};
 const CAT={software:'实用软件',tutorial:'网络教程',game:'游戏资源',activity:'活动线报'};
 const TOKEN_KEY='yunyun-gh-token';
 let tab='diary';
-let store={diary:null,notes:null,resources:null};
+let store={diary:null,notes:null,resources:null,favorites:null};
 let editing=-1;
 
 function token(){return localStorage.getItem(TOKEN_KEY)||''}
@@ -162,20 +169,20 @@ async function loadTab(name){
 function renderList(){
  const items=(store[tab]&&store[tab].items)||[];
  $('listTitle').textContent='已有'+FILES[tab].label+'（'+items.length+'）';
- if(!items.length){$('list').innerHTML='<div class="empty">还没有'+FILES[tab].label+'，在上面写第一篇吧。</div>';return}
+ if(!items.length){$('list').innerHTML='<div class="empty">还没有'+FILES[tab].label+'，在上面'+(tab==='favorites'?'添加第一条':'写第一篇')+'吧。</div>';return}
  const order=items.map((e,i)=>[e,i]).sort((a,b)=>(b[0].date||'').localeCompare(a[0].date||''));
  $('list').innerHTML=order.map(([e,i])=>`
   <article class="card item"><div class="main">
-  <div class="date">${tab==='resources'?'<span class="badge '+esc(e.category)+'">'+esc(CAT[e.category]||e.category)+'</span>':''}${esc(e.date)}${e.mood?' · '+esc(e.mood):''}</div>
+  <div class="date">${tab==='resources'?'<span class="badge '+esc(e.category)+'">'+esc(CAT[e.category]||e.category)+'</span>':''}${esc(e.date)}${e.mood?' · '+esc(e.mood):''}${e.tag?' · '+esc(e.tag):''}</div>
   <h2 class="t">${esc(e.title||'（无标题）')}</h2>
-  <div class="sum">${esc((e.summary||e.content||'').slice(0,90))}${(e.summary||e.content||'').length>90?'…':''}</div>
+  <div class="sum">${esc((e.summary||e.note||e.content||e.url||'').slice(0,90))}${(e.summary||e.note||e.content||e.url||'').length>90?'…':''}</div>
   </div><div class="acts"><button onclick="editEntry(${i})">编辑</button><button class="danger" onclick="deleteEntry(${i})">删除</button></div></article>`).join('');
 }
 
 function resetForm(){
  editing=-1;
- $('fDate').value=today();$('fTitle').value='';$('fMood').value='';$('fSummary').value='';$('fContent').value='';$('fCategory').value='software';$('fLink').value='';$('fLinkText').value='';
- $('formTitle').textContent=tab==='diary'?'写新日记':tab==='notes'?'写新心得':'发布新资源';
+ $('fDate').value=today();$('fTitle').value='';$('fMood').value='';$('fSummary').value='';$('fContent').value='';$('fCategory').value='software';$('fLink').value='';$('fLinkText').value='';$('fUrl').value='';$('fNote').value='';$('fTag').value='';
+ $('formTitle').textContent=tab==='diary'?'写新日记':tab==='notes'?'写新心得':tab==='resources'?'发布新资源':'添加收藏';
  $('submitEntry').textContent='保存并发布';
  $('cancelEdit').style.display='none';$('dirtyHint').style.display='none';
 }
@@ -183,7 +190,7 @@ window.editEntry=function(i){
  const e=store[tab].items[i];if(!e)return;
  editing=i;
  $('fDate').value=e.date||today();$('fTitle').value=e.title||'';$('fMood').value=e.mood||'';
- $('fSummary').value=e.summary||'';$('fContent').value=e.content||'';$('fCategory').value=e.category||'software';$('fLink').value=e.link||'';$('fLinkText').value=e.linkText||'';
+ $('fSummary').value=e.summary||'';$('fContent').value=e.content||'';$('fCategory').value=e.category||'software';$('fLink').value=e.link||'';$('fLinkText').value=e.linkText||'';$('fUrl').value=e.url||'';$('fNote').value=e.note||'';$('fTag').value=e.tag||'';
  $('formTitle').textContent='编辑'+FILES[tab].label;
  $('submitEntry').textContent='保存修改并发布';
  $('cancelEdit').style.display='';$('dirtyHint').style.display='none';
@@ -195,7 +202,7 @@ window.deleteEntry=async function(i){
  store[tab].items.splice(i,1);
  if(editing===i)resetForm();
  renderList();
- await publish('删除一篇'+FILES[tab].label);
+ await publish('删除一'+(tab==='favorites'?'条':'篇')+FILES[tab].label);
 };
 
 async function publish(message){
@@ -203,7 +210,7 @@ async function publish(message){
  const f=FILES[tab];
  try{
   const cur=await gh(f.path);
-  const payload=tab==='resources'?{updated:today(),items:store[tab].items}:{};if(tab!=='resources')payload[f.key]=store[tab].items;
+  const payload=(tab==='resources'||tab==='favorites')?{updated:today(),items:store[tab].items}:{};if(tab!=='resources'&&tab!=='favorites')payload[f.key]=store[tab].items;
   const body={message:message,content:textToB64(JSON.stringify(payload,null,2)+'\n'),sha:cur.sha,branch:'main'};
   await gh(f.path,{method:'PUT',headers:{'Authorization':'Bearer '+token(),'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
   showMsg('ok','发布成功 ✅ 网站约 1 分钟后更新。');
@@ -217,20 +224,26 @@ async function publish(message){
 
 async function submit(){
  const content=$('fContent').value.trim();
- if(!content){showMsg('info','正文还没写，先写点什么吧。');return}
- if(tab!=='diary'&&!$('fTitle').value.trim()){showMsg('info',FILES[tab].label+'需要一个标题。');return}
+ if(tab==='favorites'){
+  if(!$('fTitle').value.trim()){showMsg('info','收藏需要一个标题。');return}
+  if(!$('fUrl').value.trim()){showMsg('info','收藏需要填写链接。');return}
+ }else if(!content){showMsg('info','正文还没写，先写点什么吧。');return}
+ if(tab!=='diary'&&tab!=='favorites'&&!$('fTitle').value.trim()){showMsg('info',FILES[tab].label+'需要一个标题。');return}
  let entry;
  if(tab==='diary'){
   entry={date:$('fDate').value||today(),title:$('fTitle').value.trim(),mood:$('fMood').value.trim(),content:content};
  }else if(tab==='notes'){
   entry={title:$('fTitle').value.trim(),date:$('fDate').value||today(),summary:$('fSummary').value.trim()||content.slice(0,60),content:content};
- }else{
+ }else if(tab==='resources'){
   const old=editing>=0?store[tab].items[editing]:null;
   entry={id:(old&&old.id)||('r'+Date.now()),category:$('fCategory').value,title:$('fTitle').value.trim(),date:$('fDate').value||today(),summary:$('fSummary').value.trim()||content.slice(0,60),content:content,link:$('fLink').value.trim(),linkText:$('fLinkText').value.trim()};
+ }else{
+  const old=editing>=0?store[tab].items[editing]:null;
+  entry={id:(old&&old.id)||('f'+Date.now()),title:$('fTitle').value.trim(),url:$('fUrl').value.trim(),note:$('fNote').value.trim(),tag:$('fTag').value.trim(),date:$('fDate').value||today()};
  }
  const btn=$('submitEntry');btn.disabled=true;btn.textContent='发布中…';
  if(editing>=0)store[tab].items[editing]=entry;else store[tab].items.unshift(entry);
- const ok=await publish((editing>=0?'更新':'新增')+'一篇'+FILES[tab].label+(entry.title?'：'+entry.title:''));
+ const ok=await publish((editing>=0?'更新':'新增')+'一'+(tab==='favorites'?'条':'篇')+FILES[tab].label+(entry.title?'：'+entry.title:''));
  btn.disabled=false;
  if(ok){resetForm();renderList()}else{btn.textContent=editing>=0?'保存修改并发布':'保存并发布';renderList()}
 }
@@ -240,10 +253,14 @@ async function switchTab(name){
  $('tabDiary').classList.toggle('on',name==='diary');
  $('tabNotes').classList.toggle('on',name==='notes');
  $('tabResources').classList.toggle('on',name==='resources');
+ $('tabFavorites').classList.toggle('on',name==='favorites');
  $('moodWrap').style.display=name==='diary'?'':'none';
- $('summaryWrap').style.display=name==='diary'?'none':'';
+ $('summaryWrap').style.display=(name==='diary'||name==='favorites')?'none':'';
  $('catWrap').style.display=name==='resources'?'':'none';
  $('linkWrap').style.display=name==='resources'?'':'none';
+ $('contentWrap').style.display=name==='favorites'?'none':'';
+ $('favWrap').style.display=name==='favorites'?'':'none';
+ $('fTitle').placeholder=name==='diary'?'标题（日记可不填）':'标题';
  resetForm();
  if(!store[name]){
   $('list').innerHTML='<div class="empty">加载中…</div>';
@@ -262,7 +279,7 @@ function renderTokenState(){
 async function init(){
  renderTokenState();
  const q=new URLSearchParams(location.search).get('tab');
- const start=(q==='notes'||q==='resources')?q:'diary';
+ const start=(q==='notes'||q==='resources'||q==='favorites')?q:'diary';
  await switchTab(start);
  if(!token())showMsg('info','提示：先在上方填好发布令牌，写完才能发布到网站。');
 }
@@ -271,7 +288,7 @@ $('saveToken').addEventListener('click',async()=>{
  const v=$('token').value.trim();
  if(!v){showMsg('info','先把令牌粘贴进来。');return}
  localStorage.setItem(TOKEN_KEY,v);$('token').value='';
- renderTokenState();store={diary:null,notes:null,resources:null};
+ renderTokenState();store={diary:null,notes:null,resources:null,favorites:null};
  showMsg('ok','令牌已保存在本机浏览器，正在重新加载内容…');
  await switchTab(tab);
 });
@@ -280,9 +297,10 @@ $('clearToken').addEventListener('click',()=>{localStorage.removeItem(TOKEN_KEY)
 $('tabDiary').addEventListener('click',()=>switchTab('diary'));
 $('tabNotes').addEventListener('click',()=>switchTab('notes'));
 $('tabResources').addEventListener('click',()=>switchTab('resources'));
+$('tabFavorites').addEventListener('click',()=>switchTab('favorites'));
 $('submitEntry').addEventListener('click',submit);
 $('cancelEdit').addEventListener('click',resetForm);
-['fDate','fTitle','fMood','fSummary','fContent','fCategory','fLink','fLinkText'].forEach(id=>$(id).addEventListener('input',()=>{$('dirtyHint').style.display=''}));
+['fDate','fTitle','fMood','fSummary','fContent','fCategory','fLink','fLinkText','fUrl','fNote','fTag'].forEach(id=>$(id).addEventListener('input',()=>{$('dirtyHint').style.display=''}));
 
 /* 密码门（与日记页相同） */
 const HASH='ac5be62a6bb64d1079f157bad8855d7820037144dcd8d6c49cd65acebcb15718';
