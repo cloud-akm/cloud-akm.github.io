@@ -12,6 +12,7 @@
 | 心得感悟 | notes.html | notes.json | 在 notes 数组里加一条 |
 | 日记 | diary.html | diary.json | 在 entries 数组里加一条 |
 | 电影资讯 | movies.html | movies.json | 定时任务更新，也可手工加 |
+| 资源分享 | resources.html | resources.json | 后台「资源」标签页发布，也可手工加 |
 | 关于我 | about.html | about.json | 直接改字段 |
 
 各页面运行时读取同目录的 JSON 数据文件渲染内容，改内容只需改 JSON，不用动页面。
@@ -24,6 +25,9 @@
   页面按 date 倒序显示。文件里有一篇示例，可删除。
 - movies.json：`{"updatedAt":"2026-12-27 20:00","movies":[{"title":"片名","releaseDate":"2027-01-01","genre":"类型","region":"地区","summary":"简介","sourceName":"来源名","sourceUrl":"来源链接"}]}`
   页面按上映日期从近到远显示，海报为 CSS 渐变占位。文件里有一条示例。
+- resources.json：`{"updated":"2026-12-27","items":[{"id":"唯一标识","category":"software","title":"标题","date":"2026-12-27","summary":"摘要","content":"正文","link":"官网链接（可空）","linkText":"链接文字（可空）"}]}`
+  category 取值：software 实用软件 / tutorial 网络教程 / game 游戏资源 / activity 活动线报。
+  页面支持分类切换与标题搜索，点击展开详情。只放合法免费资源，链接指向官网。
 - about.json：`{"nickname":"昵称","avatar":"☁️","tagline":"一句话","interests":["兴趣1"],"intro":"自我介绍","contact":"联系方式（可空）"}`
 - data.json：福利数据，由 update_data.py 从福利巡检结果生成，勿手工编辑。
 
@@ -39,10 +43,10 @@ GitHub Pages 会自动更新网站（约 1 分钟生效）。只改内容时只�
 ## 在线编辑后台（admin.html）
 
 打开 https://cloud-akm.github.io/admin.html ，输入与日记页相同的密码解锁后，
-可在线新增/编辑/删除日记与心得，保存后直接发布到网站（约 1 分钟生效）。
-日记页、心得页右上角有「✏️ 写一篇」入口直达对应标签页。
+可在线新增/编辑/删除日记、心得与资源，保存后直接发布到网站（约 1 分钟生效）。
+日记页、心得页右上角有「✏️ 写一篇」、资源页有「✏️ 发布资源」入口直达对应标签页。
 
-发布原理：后台通过 GitHub API 把 diary.json / notes.json 提交到
+发布原理：后台通过 GitHub API 把 diary.json / notes.json / resources.json 提交到
 cloud-akm/cloud-akm.github.io 仓库 main 分支，因此需要一个 GitHub 令牌：
 
 1. 打开 https://github.com/settings/personal-access-tokens/new
