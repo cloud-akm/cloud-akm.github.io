@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>留言板 · 云云的小站</title>
+<meta name="description" content="云云的小站留言板，欢迎留言提建议">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f4ef;color:#26221c}
+header{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;padding:34px 16px 26px;text-align:center}
+header h1{margin:0;font-size:32px;letter-spacing:2px}header p{margin:10px 0 0;opacity:.92;font-size:15px;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:18px 14px}
+.card{background:#fff;border:1px solid #e7dfd2;border-radius:16px;padding:18px;box-shadow:0 2px 8px rgba(90,60,30,.06)}
+.date{color:#8a7a63;font-size:13px}
+.body{font-size:15px;line-height:1.9;white-space:pre-wrap;margin-top:6px;word-break:break-word}
+button{border:1px solid #ddd3c4;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;color:#b3392e;font-weight:700}
+button:disabled{opacity:.55;cursor:default}
+.empty{text-align:center;color:#8a7a63;padding:48px 0;line-height:1.9}
+footer{text-align:center;color:#8a7a63;font-size:13px;padding:28px 16px 40px;line-height:1.8}
+@media(max-width:640px){header h1{font-size:26px}}
+nav.topnav{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dfd2}
+nav.topnav .in{max-width:1080px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:14px;overflow-x:auto;scrollbar-width:none}
+nav.topnav .in::-webkit-scrollbar{display:none}
+nav.topnav .logo{font-weight:800;color:#b3392e;font-size:17px;text-decoration:none;white-space:nowrap}
+nav.topnav a.nl{color:#4a4234;text-decoration:none;font-size:15px;white-space:nowrap;padding:4px 2px}
+nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e}
+.form label{display:block;font-size:14px;font-weight:700;color:#4a4234;margin:0 0 6px}
+.form input,.form textarea{width:100%;border:1px solid #ddd3c4;border-radius:10px;padding:11px 12px;font-size:15px;font-family:inherit;background:#fffdf9;color:#26221c;outline:none}
+.form input:focus,.form textarea:focus{border-color:#d96b43}
+.form textarea{min-height:110px;resize:vertical;line-height:1.7}
+.form .row{margin-bottom:14px}
+.form .hint{font-size:12px;color:#8a7a63;margin-top:5px;text-align:right}
+.form .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#publish{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;border:none;padding:11px 30px;font-size:15px}
+#msg{font-size:14px;line-height:1.6}
+#msg.err{color:#b3392e}#msg.ok{color:#3d7a3d}
+.cmt{display:flex;gap:12px;margin-bottom:14px;position:relative}
+.avatar{flex:0 0 42px;width:42px;height:42px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
+.cmt .main{flex:1;min-width:0}
+.cmt .head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-right:52px}
+.cmt .name{font-weight:700;font-size:15px}
+.cmt .del{position:absolute;top:14px;right:14px;border:none;background:none;color:#b3a58d;font-size:12px;font-weight:400;padding:2px 4px}
+.cmt .del:hover{color:#b3392e}
+.count{color:#8a7a63;font-size:14px;margin:22px 2px 12px}
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl" href="movies.html">电影</a><a class="nl" href="resources.html">资源</a><a class="nl on" href="guestbook.html">留言</a><a class="nl" href="about.html">关于</a></div></nav>
+<header><h1>💬 留言板</h1><p>欢迎留言提建议，或者随便打个招呼<br>不用登录，填个昵称就能发</p></header>
+<div class="wrap">
+<form class="card form" id="form">
+<div class="row"><label for="name">昵称</label><input id="name" maxlength="24" placeholder="怎么称呼你" autocomplete="nickname"><div class="hint">最多 24 字</div></div>
+<div class="row"><label for="text">留言</label><textarea id="text" maxlength="1000" placeholder="想说点什么…"></textarea><div class="hint"><span id="cnt">0</span> / 1000 字</div></div>
+<div class="bar"><button type="submit" id="publish">发布留言</button><span id="msg"></span></div>
+</form>
+<div class="count" id="count"></div>
+<div id="list"><div class="empty">留言加载中…</div></div>
+</div>
+<footer>云云的小站<br>慢慢更新，认真生活。</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const API='https://yunyun-comments.cloud-akm.workers.dev/comments?page=guestbook';
+const COLORS=['#b3392e','#d96b43','#c98a2d','#5b8c5a','#3d7a8c','#6b5b95','#a8577a','#7a6a53'];
+const listEl=document.getElementById('list'),countEl=document.getElementById('count'),msgEl=document.getElementById('msg');
+const nameEl=document.getElementById('name'),textEl=document.getElementById('text'),pubBtn=document.getElementById('publish');
+let comments=[];
+nameEl.value=localStorage.getItem('guestbook-name')||'';
+textEl.addEventListener('input',()=>{document.getElementById('cnt').textContent=textEl.value.length});
+function fmtTime(t){
+ const d=new Date(t);if(isNaN(d))return esc(t||'');
+ const p=n=>String(n).padStart(2,'0');
+ return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes());
+}
+function colorOf(name){let h=0;for(const ch of String(name||''))h=(h*31+ch.codePointAt(0))>>>0;return COLORS[h%COLORS.length]}
+function render(){
+ countEl.textContent=comments.length?('共 '+comments.length+' 条留言'):'';
+ if(!comments.length){listEl.innerHTML='<div class="empty">还没有留言，来坐第一个沙发吧 🛋️</div>';return}
+ listEl.innerHTML=comments.map(c=>`
+  <article class="card cmt"><div class="avatar" style="background:${colorOf(c.name)}">${esc([...String(c.name||'?')][0]||'?')}</div>
+  <div class="main"><div class="head"><span class="name">${esc(c.name)}</span><span class="date">${fmtTime(c.time)}</span></div>
+  <div class="body">${esc(c.text)}</div></div>
+  <button class="del" data-id="${esc(c.id)}" title="站长删除">删除</button></article>`).join('');
+ listEl.querySelectorAll('.del').forEach(b=>b.addEventListener('click',()=>delComment(b.dataset.id)));
+}
+async function load(){
+ try{
+  const r=await fetch(API,{cache:'no-store'});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(d.error||'加载失败');
+  comments=(d.comments||[]).slice().sort((a,b)=>new Date(b.time)-new Date(a.time));
+  render();
+ }catch(e){
+  listEl.innerHTML='<div class="empty">留言加载失败，可能是网络问题。<br><button onclick="location.reload()">重新加载</button></div>';
+ }
+}
+function showMsg(t,ok){msgEl.textContent=t;msgEl.className=ok?'ok':'err'}
+document.getElementById('form').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const name=nameEl.value.trim(),text=textEl.value.trim();
+ if(!name){showMsg('先填个昵称吧');nameEl.focus();return}
+ if(!text){showMsg('留言不能为空');textEl.focus();return}
+ pubBtn.disabled=true;pubBtn.textContent='发布中…';showMsg('');
+ try{
+  const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,text})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok||d.error)throw new Error(d.error||'发布失败，请稍后再试');
+  localStorage.setItem('guestbook-name',name);
+  if(d.comment)comments.unshift(d.comment);else await load();
+  render();
+  textEl.value='';document.getElementById('cnt').textContent='0';
+  showMsg('发布成功，谢谢留言 🎉',true);
+ }catch(err){
+  showMsg(err.message&&err.message!=='Failed to fetch'?err.message:'网络不太好，发布失败，请稍后再试');
+ }finally{
+  pubBtn.disabled=false;pubBtn.textContent='发布留言';
+ }
+});
+async function delComment(id){
+ const pw=prompt('站长删帖，请输入站长密码：');
+ if(pw===null||pw==='')return;
+ try{
+  const r=await fetch(API,{method:'DELETE',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,password:pw})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok||d.error)throw new Error(d.error||'删除失败');
+  comments=comments.filter(c=>String(c.id)!==String(id));
+  render();showMsg('已删除',true);
+ }catch(err){
+  alert(err.message&&err.message!=='Failed to fetch'?err.message:'网络不太好，删除失败，请稍后再试');
+ }
+}
+load();
+</script>
+</body>
+</html>
