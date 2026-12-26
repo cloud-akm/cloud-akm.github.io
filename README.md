@@ -35,3 +35,21 @@ GitHub Pages 会自动更新网站（约 1 分钟生效）。只改内容时只�
 注意：直接双击本地 html 以 file:// 打开时，浏览器会拦截读取 JSON 数据文件，
 页面会显示加载失败提示（福利页有内嵌快照兜底）；通过网站地址访问则正常。
 收藏/已领取保存在访问者浏览器本地，不受数据更新影响。
+
+## 在线编辑后台（admin.html）
+
+打开 https://cloud-akm.github.io/admin.html ，输入与日记页相同的密码解锁后，
+可在线新增/编辑/删除日记与心得，保存后直接发布到网站（约 1 分钟生效）。
+日记页、心得页右上角有「✏️ 写一篇」入口直达对应标签页。
+
+发布原理：后台通过 GitHub API 把 diary.json / notes.json 提交到
+cloud-akm/cloud-akm.github.io 仓库 main 分支，因此需要一个 GitHub 令牌：
+
+1. 打开 https://github.com/settings/personal-access-tokens/new
+2. 选 Fine-grained token；Repository access 选 Only select repositories，
+   勾选 cloud-akm.github.io
+3. Permissions 里把 Contents 设为 Read and write，有效期按喜好选
+4. 生成后把令牌粘贴到后台的「发布令牌」框里保存
+
+令牌只保存在填写它的那台设备的浏览器 localStorage 里，不会写进网站文件，
+换设备需重新填一次；后台里可随时更换或清除。令牌过期后重新创建一个更换即可。

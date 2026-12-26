@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写作后台 · 云云的小站</title>
+<meta name="description" content="云云的小站写作后台">
+<meta name="robots" content="noindex,nofollow">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f4ef;color:#26221c}
+header{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;padding:34px 16px 26px;text-align:center}
+header h1{margin:0;font-size:32px;letter-spacing:2px}header p{margin:10px 0 0;opacity:.92;font-size:15px;line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px}
+.card{background:#fff;border:1px solid #e7dfd2;border-radius:16px;padding:18px;box-shadow:0 2px 8px rgba(90,60,30,.06);margin-bottom:14px}
+.date{color:#8a7a63;font-size:13px}h2.t{margin:6px 0 8px;font-size:20px;line-height:1.45}
+.sum{color:#665c4d;font-size:14px;line-height:1.75}.body{font-size:15px;line-height:1.9;white-space:pre-wrap;margin-top:10px}
+button{border:1px solid #ddd3c4;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;color:#b3392e;font-weight:700}
+button.primary{background:#b3392e;color:#fff;border:none;padding:12px 22px;font-size:15px}
+button.ghost{color:#665c4d}
+button.danger{color:#b3392e}
+button:disabled{opacity:.5;cursor:default}
+.empty{text-align:center;color:#8a7a63;padding:40px 0;line-height:1.9}
+footer{text-align:center;color:#8a7a63;font-size:13px;padding:28px 16px 40px;line-height:1.8}
+@media(max-width:640px){header h1{font-size:26px}}
+nav.topnav{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e7dfd2}
+nav.topnav .in{max-width:1080px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:14px;overflow-x:auto;scrollbar-width:none}
+nav.topnav .in::-webkit-scrollbar{display:none}
+nav.topnav .logo{font-weight:800;color:#b3392e;font-size:17px;text-decoration:none;white-space:nowrap}
+nav.topnav a.nl{color:#4a4234;text-decoration:none;font-size:15px;white-space:nowrap;padding:4px 2px}
+nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{flex:1;padding:12px;font-size:16px;border-radius:12px}
+.tabs button.on{background:#b3392e;color:#fff;border-color:#b3392e}
+label{display:block;font-size:14px;color:#665c4d;margin:12px 0 5px;font-weight:700}
+input[type=text],input[type=password],input[type=date],textarea{width:100%;padding:11px 12px;border:1px solid #ddd3c4;border-radius:10px;font-size:15px;font-family:inherit;background:#fffdf9;color:#26221c}
+textarea{min-height:170px;line-height:1.8;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1}.row>button{flex:0 0 auto}
+.item{display:flex;gap:10px;align-items:flex-start}
+.item .main{flex:1;min-width:0}
+.item .acts{display:flex;gap:6px;flex:0 0 auto}
+.msg{border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7;margin-bottom:14px;display:none}
+.msg.ok{display:block;background:#e9f5e4;color:#2e6b22;border:1px solid #bfe0b4}
+.msg.bad{display:block;background:#fdecea;color:#9c2b21;border:1px solid #f3c1ba}
+.msg.info{display:block;background:#fdf3e0;color:#7a5a16;border:1px solid #ecd9ac}
+.help{font-size:13px;color:#665c4d;line-height:1.85}
+.help a{color:#b3392e}
+code{background:#f3ede2;border-radius:5px;padding:1px 6px;font-size:13px}
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl" href="movies.html">电影</a><a class="nl" href="about.html">关于</a></div></nav>
+<header><h1>✏️ 写作后台</h1><p>写日记、记心得，保存后直接发布到网站</p></header>
+
+<div class="wrap" id="gate"><div class="card" style="max-width:380px;margin:40px auto;text-align:center">
+<div style="font-size:40px">🔒</div><h2 class="t">后台已上锁</h2>
+<p class="sum">请输入密码进入</p>
+<input id="pw" type="password" inputmode="numeric" placeholder="密码" style="text-align:center;margin:12px 0">
+<button id="unlock" class="primary" style="width:100%">解锁</button>
+<p id="err" class="sum" style="color:#b3392e;min-height:20px"></p></div></div>
+
+<div class="wrap" id="content" style="display:none">
+<div class="msg" id="msg"></div>
+
+<div class="card" id="tokenCard">
+<h2 class="t">🔑 发布令牌</h2>
+<div id="tokenState" class="sum"></div>
+<div id="tokenForm">
+<label for="token">GitHub 令牌（只保存在你这台设备的浏览器里，不会上传到网站）</label>
+<div class="row"><input type="password" id="token" placeholder="github_pat_…" autocomplete="off"><button id="saveToken">保存令牌</button></div>
+<p class="help">第一次用需要先创建一个令牌：打开
+<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 令牌创建页</a>，
+选 <b>Fine-grained token</b>；Repository access 选 <b>Only select repositories</b> 并勾选
+<code>cloud-akm.github.io</code>；Permissions 里把 <b>Contents</b> 设为 <b>Read and write</b>；
+有效期按喜好选。生成后把令牌粘贴到上面保存。之后在这台设备上写东西就不用再填了。</p>
+</div>
+<div class="row" id="tokenActions" style="display:none"><button class="ghost" id="changeToken">更换令牌</button><button class="danger" id="clearToken">清除令牌</button></div>
+</div>
+
+<div class="tabs">
+<button id="tabDiary" class="on">📔 日记</button>
+<button id="tabNotes">💡 心得</button>
+</div>
+
+<div class="card">
+<h2 class="t" id="formTitle">写新日记</h2>
+<label for="fDate">日期</label>
+<input type="date" id="fDate">
+<label for="fTitle">标题</label>
+<input type="text" id="fTitle" placeholder="标题（日记可不填）">
+<div id="moodWrap"><label for="fMood">心情</label>
+<input type="text" id="fMood" placeholder="比如：开心 / 平静 / 有点累（可不填）"></div>
+<div id="summaryWrap" style="display:none"><label for="fSummary">摘要</label>
+<input type="text" id="fSummary" placeholder="一句话摘要，显示在心得列表里"></div>
+<label for="fContent">正文</label>
+<textarea id="fContent" placeholder="想写什么就写什么…"></textarea>
+<div class="row" style="margin-top:14px">
+<button class="primary" id="submitEntry">保存并发布</button>
+<button class="ghost" id="cancelEdit" style="display:none">取消编辑</button>
+</div>
+<p class="help" id="dirtyHint" style="display:none">有未保存的修改，点「保存并发布」后约 1 分钟网站更新。</p>
+</div>
+
+<h2 class="t" id="listTitle" style="margin:20px 4px 10px">已有日记</h2>
+<div id="list"><div class="empty">加载中…</div></div>
+</div>
+
+<footer>云云的小站<br>慢慢更新，认真生活。</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const REPO='cloud-akm/cloud-akm.github.io';
+const FILES={diary:{path:'diary.json',key:'entries',label:'日记'},notes:{path:'notes.json',key:'notes',label:'心得'}};
+const TOKEN_KEY='yunyun-gh-token';
+let tab='diary';
+let store={diary:null,notes:null};
+let editing=-1;
+
+function token(){return localStorage.getItem(TOKEN_KEY)||''}
+function showMsg(kind,text){const m=$('msg');m.className='msg '+kind;m.textContent=text;if(kind==='ok')setTimeout(()=>{m.className='msg'},6000);window.scrollTo({top:0,behavior:'smooth'})}
+function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function b64ToText(b64){const bin=atob(b64.replace(/\s/g,''));const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes)}
+function textToB64(t){const bytes=new TextEncoder().encode(t);let bin='';bytes.forEach(b=>bin+=String.fromCharCode(b));return btoa(bin)}
+
+async function gh(path,opts){
+ const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/'+path,Object.assign({headers:{'Authorization':'Bearer '+token(),'Accept':'application/vnd.github+json'}},opts||{}));
+ if(!r.ok){
+  let detail='';try{detail=(await r.json()).message||''}catch(e){}
+  if(r.status===401)throw new Error('令牌无效或已过期，请重新创建令牌后在上方更换。');
+  if(r.status===403)throw new Error('令牌没有这个仓库的写入权限。请确认令牌授权了 cloud-akm.github.io 仓库，且 Contents 权限是 Read and write。');
+  if(r.status===404)throw new Error('找不到文件或令牌无权访问这个仓库，请检查令牌的仓库授权范围。');
+  if(r.status===409)throw new Error('文件刚被别处改过，请刷新页面重新加载后再保存。');
+  throw new Error('请求失败（'+r.status+'）'+(detail?'：'+detail:''));
+ }
+ return r.json();
+}
+
+async function loadTab(name){
+ const f=FILES[name];
+ if(token()){
+  const d=await gh(f.path);
+  const json=JSON.parse(b64ToText(d.content));
+  store[name]={items:json[f.key]||[]};
+ }else{
+  const r=await fetch(f.path,{cache:'no-store'});
+  if(!r.ok)throw new Error('读取 '+f.path+' 失败');
+  const json=await r.json();
+  store[name]={items:json[f.key]||[]};
+ }
+}
+
+function renderList(){
+ const items=(store[tab]&&store[tab].items)||[];
+ $('listTitle').textContent='已有'+FILES[tab].label+'（'+items.length+'）';
+ if(!items.length){$('list').innerHTML='<div class="empty">还没有'+FILES[tab].label+'，在上面写第一篇吧。</div>';return}
+ const order=items.map((e,i)=>[e,i]).sort((a,b)=>(b[0].date||'').localeCompare(a[0].date||''));
+ $('list').innerHTML=order.map(([e,i])=>`
+  <article class="card item"><div class="main">
+  <div class="date">${esc(e.date)}${e.mood?' · '+esc(e.mood):''}</div>
+  <h2 class="t">${esc(e.title||'（无标题）')}</h2>
+  <div class="sum">${esc((e.summary||e.content||'').slice(0,90))}${(e.summary||e.content||'').length>90?'…':''}</div>
+  </div><div class="acts"><button onclick="editEntry(${i})">编辑</button><button class="danger" onclick="deleteEntry(${i})">删除</button></div></article>`).join('');
+}
+
+function resetForm(){
+ editing=-1;
+ $('fDate').value=today();$('fTitle').value='';$('fMood').value='';$('fSummary').value='';$('fContent').value='';
+ $('formTitle').textContent=tab==='diary'?'写新日记':'写新心得';
+ $('submitEntry').textContent='保存并发布';
+ $('cancelEdit').style.display='none';$('dirtyHint').style.display='none';
+}
+window.editEntry=function(i){
+ const e=store[tab].items[i];if(!e)return;
+ editing=i;
+ $('fDate').value=e.date||today();$('fTitle').value=e.title||'';$('fMood').value=e.mood||'';
+ $('fSummary').value=e.summary||'';$('fContent').value=e.content||'';
+ $('formTitle').textContent='编辑'+FILES[tab].label;
+ $('submitEntry').textContent='保存修改并发布';
+ $('cancelEdit').style.display='';$('dirtyHint').style.display='none';
+ window.scrollTo({top:0,behavior:'smooth'});
+};
+window.deleteEntry=async function(i){
+ const e=store[tab].items[i];if(!e)return;
+ if(!confirm('确定删除「'+(e.title||e.date||'这条')+'」吗？删除后会发布到网站。'))return;
+ store[tab].items.splice(i,1);
+ if(editing===i)resetForm();
+ renderList();
+ await publish('删除一篇'+FILES[tab].label);
+};
+
+async function publish(message){
+ if(!token()){showMsg('info','还没有填写发布令牌。先按上方说明创建令牌并保存，才能发布到网站。');return false}
+ const f=FILES[tab];
+ try{
+  const cur=await gh(f.path);
+  const payload={};payload[f.key]=store[tab].items;
+  const body={message:message,content:textToB64(JSON.stringify(payload,null,2)+'\n'),sha:cur.sha,branch:'main'};
+  await gh(f.path,{method:'PUT',headers:{'Authorization':'Bearer '+token(),'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
+  showMsg('ok','发布成功 ✅ 网站约 1 分钟后更新。');
+  return true;
+ }catch(err){
+  showMsg('bad','发布失败：'+err.message);
+  try{await loadTab(tab);renderList()}catch(e){}
+  return false;
+ }
+}
+
+async function submit(){
+ const content=$('fContent').value.trim();
+ if(!content){showMsg('info','正文还没写，先写点什么吧。');return}
+ if(tab==='notes'&&!$('fTitle').value.trim()){showMsg('info','心得需要一个标题。');return}
+ let entry;
+ if(tab==='diary'){
+  entry={date:$('fDate').value||today(),title:$('fTitle').value.trim(),mood:$('fMood').value.trim(),content:content};
+ }else{
+  entry={title:$('fTitle').value.trim(),date:$('fDate').value||today(),summary:$('fSummary').value.trim()||content.slice(0,60),content:content};
+ }
+ const btn=$('submitEntry');btn.disabled=true;btn.textContent='发布中…';
+ if(editing>=0)store[tab].items[editing]=entry;else store[tab].items.unshift(entry);
+ const ok=await publish((editing>=0?'更新':'新增')+'一篇'+FILES[tab].label+(entry.title?'：'+entry.title:''));
+ btn.disabled=false;
+ if(ok){resetForm();renderList()}else{btn.textContent=editing>=0?'保存修改并发布':'保存并发布';renderList()}
+}
+
+async function switchTab(name){
+ tab=name;
+ $('tabDiary').classList.toggle('on',name==='diary');
+ $('tabNotes').classList.toggle('on',name==='notes');
+ $('moodWrap').style.display=name==='diary'?'':'none';
+ $('summaryWrap').style.display=name==='notes'?'':'none';
+ resetForm();
+ if(!store[name]){
+  $('list').innerHTML='<div class="empty">加载中…</div>';
+  try{await loadTab(name)}catch(err){$('list').innerHTML='<div class="empty">加载失败：'+esc(err.message)+'</div>';return}
+ }
+ renderList();
+}
+
+function renderTokenState(){
+ const has=!!token();
+ $('tokenState').textContent=has?'已保存令牌，可以直接写作发布。':'还没有令牌：可以先看已有内容，但发布前需要填令牌。';
+ $('tokenForm').style.display=has?'none':'';
+ $('tokenActions').style.display=has?'flex':'none';
+}
+
+async function init(){
+ renderTokenState();
+ const start=new URLSearchParams(location.search).get('tab')==='notes'?'notes':'diary';
+ await switchTab(start);
+ if(!token())showMsg('info','提示：先在上方填好发布令牌，写完才能发布到网站。');
+}
+
+$('saveToken').addEventListener('click',async()=>{
+ const v=$('token').value.trim();
+ if(!v){showMsg('info','先把令牌粘贴进来。');return}
+ localStorage.setItem(TOKEN_KEY,v);$('token').value='';
+ renderTokenState();store={diary:null,notes:null};
+ showMsg('ok','令牌已保存在本机浏览器，正在重新加载内容…');
+ await switchTab(tab);
+});
+$('changeToken').addEventListener('click',()=>{$('tokenForm').style.display='';$('token').focus()});
+$('clearToken').addEventListener('click',()=>{localStorage.removeItem(TOKEN_KEY);renderTokenState();showMsg('info','令牌已清除。')});
+$('tabDiary').addEventListener('click',()=>switchTab('diary'));
+$('tabNotes').addEventListener('click',()=>switchTab('notes'));
+$('submitEntry').addEventListener('click',submit);
+$('cancelEdit').addEventListener('click',resetForm);
+['fDate','fTitle','fMood','fSummary','fContent'].forEach(id=>$(id).addEventListener('input',()=>{$('dirtyHint').style.display=''}));
+
+/* 密码门（与日记页相同） */
+const HASH='ac5be62a6bb64d1079f157bad8855d7820037144dcd8d6c49cd65acebcb15718';
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function openAdmin(){$('gate').style.display='none';$('content').style.display='block';init()}
+if(sessionStorage.getItem('diary-ok')==='1')openAdmin();
+async function tryUnlock(){const v=$('pw').value;if(await sha(v)===HASH){sessionStorage.setItem('diary-ok','1');openAdmin()}else{$('err').textContent='密码不对，再试一次'}}
+$('unlock').addEventListener('click',tryUnlock);
+$('pw').addEventListener('keydown',e=>{if(e.key==='Enter')tryUnlock()});
+</script>
+</body>
+</html>
