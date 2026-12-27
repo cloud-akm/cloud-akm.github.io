@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>留言板 · 云云的小站</title>
-<meta name="description" content="云云的小站留言板，欢迎留言提建议">
+<title>留言板 · 云云情报站</title>
+<meta name="description" content="云云情报站留言板，欢迎留言提建议">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f4ef;color:#26221c}
 header{background:linear-gradient(135deg,#b3392e,#d96b43);color:#fff;padding:34px 16px 26px;text-align:center}
@@ -45,7 +45,7 @@ nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e
 </style>
 </head>
 <body>
-<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云的小站</a><a class="nl" href="index.html">首页</a><a class="nl" href="deals.html">情报站</a><a class="nl" href="notes.html">心得</a><a class="nl" href="diary.html">日记</a><a class="nl" href="movies.html">电影</a><a class="nl" href="resources.html">资源</a><a class="nl on" href="guestbook.html">留言</a><a class="nl" href="favorites.html">收藏</a><a class="nl" href="about.html">关于</a></div></nav>
+<nav class="topnav"><div class="in"><a class="logo" href="index.html">☁️ 云云情报站</a><a class="nl" href="index.html">情报站</a><a class="nl" href="movies.html">电影</a><a class="nl" href="resources.html">资源</a><a class="nl on" href="guestbook.html">留言</a></div></nav>
 <header><h1>💬 留言板</h1><p>欢迎留言提建议，或者随便打个招呼<br>不用登录，填个昵称就能发</p></header>
 <div class="wrap">
 <form class="card form" id="form">
@@ -56,7 +56,7 @@ nav.topnav a.nl.on{color:#b3392e;font-weight:700;border-bottom:2px solid #b3392e
 <div class="count" id="count"></div>
 <div id="list"><div class="empty">留言加载中…</div></div>
 </div>
-<footer>云云的小站<br>慢慢更新，认真生活。</footer>
+<footer>云云情报站<br>慢慢更新，认真生活。</footer>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const API='https://yunyun-comments.cloud-akm.workers.dev/comments?page=guestbook';
