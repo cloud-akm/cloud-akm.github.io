@@ -1,6 +1,116 @@
 {
  "items": [
   {
+   "id": "game-unbeatable-epic",
+   "category": "game",
+   "title": "Epic限免《UNBEATABLE》今晚截止，领了永久入库",
+   "date": "2026-12-27",
+   "summary": "节奏冒险游戏完整版在Epic限时免费，北京时间12月28日00:00截止，领取后永久保留。",
+   "content": "Epic节日神秘游戏本轮送节奏冒险游戏《UNBEATABLE》完整版（非试玩），北京时间12月28日00:00截止领取，领完永久入库，付费DLC不在赠送范围。\n\n领取方法：登录Epic账号，在商城免费游戏区找到该游戏，选基础版点获取，确认订单总额为0再提交。不用绑卡，领完不用急着下载。假期大促期间Epic每天凌晨换一款神秘游戏，只给24小时，记得每天看一眼。\n\n来源：公开资讯整理，以Epic商城页面为准",
+   "link": "https://store.epicgames.com/zh-CN/free-games",
+   "linkText": "Epic免费游戏专区"
+  },
+  {
+   "id": "act-guobu-2026",
+   "category": "activity",
+   "title": "国补末班车：12月31日截止，数码家电补15%",
+   "date": "2026-12-27",
+   "summary": "2026年消费品以旧换新国补12月31日收官：数码封顶500元、家电封顶1500元，额度先到先得。",
+   "content": "2026年国补执行到12月31日，额度用完提前结束。口径：手机、平板、智能手表/手环、智能眼镜（单品不超6000元）按实付价补15%、单件封顶500元；冰箱、洗衣机、电视、空调、热水器、电脑须一级能效/水效，补15%、单件封顶1500元。每人每类每年限1件。\n\n参与建议：只在京东、淘宝等平台App内官方国补会场申领，认准商品页和结算页的「国家补贴」标识；不要点短信群聊里的陌生链接。刚需再买，别为补贴硬凑单；具体规则以属地和平台页面为准。\n\n来源：公开政策资讯整理",
+   "link": "https://www.zbzdm.com/p/101566.html",
+   "linkText": "查看原文"
+  },
+  {
+   "id": "sw-ppdesk",
+   "category": "software",
+   "title": "PPDesk开源远程桌面v0.2.14：免注册、安卓端上线",
+   "date": "2026-12-22",
+   "summary": "免费开源远程桌面，输入设备ID和验证码即可连接，新版支持自动重连、文件拖放，新增安卓App。",
+   "content": "PPDesk（PP远程）是免费开源的远程桌面软件，支持Windows和macOS，无需注册账号，输入设备ID和验证码就能连接，支持点对点直连和自建服务器。\n\nv0.2.14更新：网络切换或短时断网自动重连、电脑间文件拖放、SSH配对；新推出的安卓App可用手机操作Windows和Mac。安装包体积很小（Windows版约6.4MB）。\n\n下载认准官方渠道，远程工具涉及屏幕和文件权限，只在自己设备上使用，验证码不要告诉陌生人。\n\n来源：掘金",
+   "link": "https://juejin.cn/post/7721940380472819766",
+   "linkText": "查看原文"
+  },
+  {
+   "id": "sw-arke",
+   "category": "software",
+   "title": "Arke v0.15.0：开源Windows文件管理器，大文件夹不卡",
+   "date": "2026-12-24",
+   "summary": "Rust编写的开源文件管理器，空格预览、全盘索引、标签和工作区，适合文件多的电脑。",
+   "content": "Arke是开源免费的Windows文件管理器，主打大文件夹浏览不卡：本地全盘文件名索引、空格快速预览、分栏标签页。v0.15.0（12月24日）新增文件标签、工作区切换、收藏分组和右键自定义命令。\n\n注意：软件还在0.x快速迭代期，安装包未做Windows代码签名，首次运行可能被SmartScreen拦截。只从官方GitHub Releases下载，不要去仿冒站。\n\n来源：公开资讯整理",
+   "link": "https://github.com/Koimsurai/Arke/releases",
+   "linkText": "官方下载"
+  },
+  {
+   "id": "sw-exment",
+   "category": "software",
+   "title": "Exment v7.3.21：免费开源无代码Web数据库",
+   "date": "2026-12-23",
+   "summary": "开源无代码/低代码数据库平台，表、表单、权限、工作流、API都内置，自建部署完全免费。",
+   "content": "Exment是免费开源（GPL）的无代码·低代码Web数据库平台，在界面上就能构建业务应用，表、表单视图、细致权限、工作流、API和操作日志都内置，用户数和功能无限制。\n\nv7.3.21于12月23日发布。运行需要PHP 8.2以上（建议8.3+）和MySQL/MariaDB等数据库，可装在Linux、Windows Server、Docker或虚拟主机上。适合想自建小型管理系统、又不想按人头付费的团队。\n\n来源：Exment官网",
+   "link": "https://exment.net/zh/",
+   "linkText": "Exment官网"
+  },
+  {
+   "id": "sw-everything",
+   "category": "software",
+   "title": "Everything：Windows文件秒搜，输入即出结果",
+   "date": "2026-12-27",
+   "summary": "免费文件搜索工具，索引NTFS卷实现毫秒级搜索，体积几MB、无广告。",
+   "content": "Everything是Windows上最快的文件名搜索工具之一：它索引NTFS卷的主文件表，启动瞬间完成索引，输入关键词立刻出结果，比系统自带搜索快得多。\n\n进阶用法：支持搜索语法，如 ext:pdf size:>10mb date:today 可秒找今天创建的大PDF。完全免费、无广告，认准官网 voidtools.com 下载，别去第三方下载站。",
+   "link": "https://www.voidtools.com/",
+   "linkText": "Everything官网"
+  },
+  {
+   "id": "sw-sharex",
+   "category": "software",
+   "title": "ShareX：免费截图录屏OCR一套搞定",
+   "date": "2026-12-27",
+   "summary": "开源免费截图工具，区域/滚动截图、标注、录GIF、OCR取字全都有。",
+   "content": "ShareX是免费开源的截图工具：全屏、窗口、矩形区域、滚动长截图都支持，标注工具齐全（箭头、高亮、马赛克）；内置OCR可把图片里的文字提取出来；还能录屏和录GIF。\n\n截图后动作可自定义：自动复制到剪贴板、保存到文件夹等。认准官网 getsharex.com 下载，安装时留意取消不必要的附加组件。",
+   "link": "https://getsharex.com/",
+   "linkText": "ShareX官网"
+  },
+  {
+   "id": "sw-localsend",
+   "category": "software",
+   "title": "LocalSend：跨平台局域网传文件，不用账号不走云端",
+   "date": "2026-12-27",
+   "summary": "免费开源的隔空投送替代品，同一Wi-Fi下手机电脑互传文件，支持安卓/iOS/Windows/Mac。",
+   "content": "LocalSend是免费开源的局域网文件传输工具：同一Wi-Fi下设备自动发现，点一下就传文件、文件夹和文本，不用注册账号，数据不经过云端服务器，全程加密传输，还能设PIN码。\n\n支持Windows、macOS、Linux、安卓和iOS，弥补了隔空投送只能在苹果设备间用的限制。认准官网 localsend.org 下载。",
+   "link": "https://localsend.org/zh-CN",
+   "linkText": "LocalSend官网"
+  },
+  {
+   "id": "sw-bitwarden",
+   "category": "software",
+   "title": "Bitwarden：免费开源密码管理器，全平台同步",
+   "date": "2026-12-27",
+   "summary": "只需记一个主密码，自动填充各网站登录信息，个人免费版无限设备同步。",
+   "content": "Bitwarden是开源的密码管理器：所有网站和App的密码集中加密存放，你只需记住一个主密码，登录时自动填充。个人免费版支持无限设备同步，覆盖Windows、Mac、安卓、iOS和浏览器扩展。\n\n使用建议：主密码设长一点、别和其他网站重复，并开启两步验证。认准官网 bitwarden.com 下载，别用来路不明的修改版。",
+   "link": "https://bitwarden.com/",
+   "linkText": "Bitwarden官网"
+  },
+  {
+   "id": "sw-handbrake",
+   "category": "software",
+   "title": "HandBrake：免费开源视频压缩转换工具",
+   "date": "2026-12-27",
+   "summary": "把大视频压小、批量转MP4，无广告，支持Windows/Mac/Linux。",
+   "content": "HandBrake是开源免费的视频转码工具：常用场景是把视频批量转成统一MP4格式，或用高压缩率参数把大体积视频压小省空间。支持批量队列，多个文件拖进任务列表统一参数一口气跑完。\n\n界面简洁无广告，认准官网 handbrake.fr 下载。",
+   "link": "https://handbrake.fr",
+   "linkText": "HandBrake官网"
+  },
+  {
+   "id": "sw-libreoffice",
+   "category": "software",
+   "title": "LibreOffice：免费开源办公套件，兼容Word/Excel/PPT",
+   "date": "2026-12-27",
+   "summary": "文字、表格、演示全套免费无广告，能直接打开编辑docx/xlsx/pptx。",
+   "content": "LibreOffice是完全免费、开源、无广告的办公套件，包含Writer文字处理、Calc表格、Impress演示等组件，支持Windows、Mac、Linux，能直接打开和编辑docx、xlsx、pptx等微软格式文档。\n\n日常办公基本全覆盖，复杂宏和特殊样式偶尔有错位。认准官网 libreoffice.org 下载中文版。",
+   "link": "https://zh-cn.libreoffice.org",
+   "linkText": "LibreOffice官网"
+  },
+  {
    "id": "x6d-alipay-store-redpacket",
    "category": "activity",
    "title": "支付宝实体店通用消费红包线报",
