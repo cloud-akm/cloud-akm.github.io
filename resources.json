@@ -269,6 +269,26 @@
    "linkText": "京东官网",
    "summary": "京东官方免费试用频道可申请试用商品，中签后按规则提交报告。",
    "title": "京东免费试用：官方试用频道参与方法"
+  },
+  {
+   "id": "sw-handbrake-1120",
+   "category": "software",
+   "title": "HandBrake 1.12.0 发布：新增 AV1 4K 预设与 BM3D 降噪",
+   "date": "2026-12-27",
+   "summary": "开源视频转码工具 12 月 20 日发布 1.12.0，新增 Blackwell 显卡 H.264 10-bit 硬编、AV1 4K 预设和 BM3D、Deband 滤镜。",
+   "content": "HandBrake 1.12.0 于 12 月 20 日发布（官方 GitHub 发布页）。主要变化：\n\n1. 视频编码：新增英伟达 Blackwell 架构显卡的 H.264 10-bit（High10）硬件编码器、AV1 NVENC 2160p 4K 预设、Intel QSV VP9 硬件编码器，并加入实验性的 AMD VCN 硬件解码。\n2. 滤镜：新增 BM3D 降噪和 Deband 去色带滤镜；NLMeans 滤镜修复了高码深下的越界读取问题并改进内存管理。\n3. 音频与稳定性：修复多声道混流、尾部帧未编码和若干音画同步问题，帧率调整算法更稳定。\n\n升级提醒：官方建议更新前先清空队列里的待转码任务，并备份自定义预设和偏好设置，新版本可能不兼容旧配置；Windows 用户需要先装好 Microsoft .NET Desktop Runtime 10.0。\n\n下载只认官网 handbrake.fr 或官方 GitHub 发布页。\n\n来源：HandBrake 官方 GitHub 发布页",
+   "link": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0",
+   "linkText": "官方发布页"
+  },
+  {
+   "id": "sw-localsend-1191",
+   "category": "software",
+   "title": "LocalSend v1.19.1 发布：收藏设备指纹校验加固",
+   "date": "2026-12-27",
+   "summary": "局域网传文件工具 12 月 12 日发布 v1.19.1，修复安卓 TV 端问题，并加固收藏设备指纹校验、限制请求体大小。",
+   "content": "LocalSend v1.19.1 于 12 月 12 日发布（官方 GitHub 发布页），主要是安卓 TV 端的修复和一批安全加固：\n\n1. 安全：向收藏设备发送时会校验已保存的指纹；限制 JSON 请求体大小，防止内存被撑爆。\n2. 安卓 TV：接收页改用横幅提示更新内容，给焦点控件加了焦点框，修复导航问题。\n3. 稳定性：导入大量文件时显示加载提示；修复旧内核（无 SO_REUSEPORT）下多播发现失效的问题；Linux 下从 Dolphin 等文件管理器拖放无反应的问题也已修复。\n4. 性能：空闲、被遮挡或在后台时停止旋转 logo 动画。\n\n软件本身免费开源，认准官网 localsend.org 或官方 GitHub 发布页下载。\n\n来源：LocalSend 官方 GitHub 发布页",
+   "link": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+   "linkText": "官方发布页"
   }
  ],
  "updated": "2026-12-27"
