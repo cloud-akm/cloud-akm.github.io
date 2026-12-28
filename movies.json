@@ -1,6 +1,15 @@
 {
  "movies": [
   {
+   "title": "复仇者联盟5：毁灭之日",
+   "releaseDate": "2026-12-16",
+   "genre": "动作 / 科幻",
+   "region": "美国",
+   "summary": "罗素兄弟回归执导，小罗伯特·唐尼饰演反派毁灭博士，复仇者联盟、神奇四侠与X战警集结应对多元宇宙危机。内地12月16日领先北美两天上映，预售破3亿元，口碑两极分化。",
+   "sourceName": "凤凰网科技（IT之家）",
+   "sourceUrl": "https://tech.ifeng.com/c/8yt1YEQORUW"
+  },
+  {
    "genre": "喜剧 / 剧情",
    "region": "中国大陆",
    "releaseDate": "2026-12-31",
@@ -64,33 +73,6 @@
    "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311"
   },
   {
-   "title": "狼牙行动",
-   "releaseDate": "2026-12-31",
-   "genre": "动作 / 犯罪",
-   "region": "中国大陆",
-   "summary": "聂谢芳执导，杨盛业、郭坭尔、柯国庆主演。退伍侦察兵尊言在境外遭遇突发冲突与恶意诬陷，为营救身陷险境的同伴陈旭、洗刷自身污名并守护无辜人质，组建临时小队深入险境与不法团伙展开对抗。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/38412138/"
-  },
-  {
-   "title": "骗我一辈子",
-   "releaseDate": "2026-12-31",
-   "genre": "剧情 / 喜剧 / 家庭",
-   "region": "中国大陆 / 中国香港",
-   "summary": "李力持、陈元正执导，胡杏儿、陈晓东、陈紫函、吴孟达、谢天华、邵音音主演。音乐制作人骆阳与歌手程心儿婚后生下有音乐天赋的女儿可可，一首歌让程心儿走红；夫妻忙到疏于照顾，可可高烧失明、程心儿精神衰弱后失踪，骆阳带女儿隐居偏远村庄为她造了一个童话世界，多年后程心儿寻回父女，两人在教育方式上再度碰撞。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/37469798/"
-  },
-  {
-   "title": "花谢花又开",
-   "releaseDate": "2026-12-31",
-   "genre": "剧情",
-   "region": "中国大陆",
-   "summary": "熙道执导，宋歌、邢昀、李澍主演。七年婚姻亮起红灯、事业风暴骤起，一对夫妻在债务与流言的寒冬里被迫并肩，从深夜一碗热粥、一句笨拙的安慰开始重新靠近。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/37435646/"
-  },
-  {
    "genre": "悬疑 / 智斗",
    "region": "中国大陆",
    "releaseDate": "2027-01-01",
@@ -118,13 +100,22 @@
    "title": "明天，会更好"
   },
   {
+   "title": "天使的守望",
+   "releaseDate": "2027-01-08",
+   "genre": "剧情",
+   "region": "中国大陆",
+   "summary": "李一男执导，陆玲、许之糯、沈凯、王润萱主演，改编自陈祥江小说《缘结万安堂》，以闽南乡村医生张特鸿为原型，讲两代医者在乡土行医中的坚守、遗憾与和解；曾获第五届香港紫荆花国际电影节最佳中小成本电影奖。",
+   "sourceName": "北青网",
+   "sourceUrl": "http://ent.ynet.com/2026/12/25/4074619t1254.html"
+  },
+  {
    "title": "匿名玩家",
    "releaseDate": "2027-01-08",
-   "genre": "动作 / 科幻 / 动画",
+   "genre": "动画 / 科幻",
    "region": "中国大陆",
-   "summary": "王巍执导。未来世界人类与硅基文明终极对抗，主角小龙在虚拟战场「星火城」集结全球算力，突破开发者预设的毁灭程序；影片历时五年打磨，把递归算法等硬核概念写进东方科幻外壳，中式古风机甲与超现实视觉是看点。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/35059582/"
+   "summary": "王巍编剧执导的东方机甲科幻动画，广州本土团队历时五年多创作，将中式古风机甲与东方哲思融入人类与硅基文明对抗的故事，探讨AI时代力量、责任与生命价值，12月15日官宣定档。",
+   "sourceName": "搜狐网",
+   "sourceUrl": "https://www.sohu.com/a/1115773095_119778"
   },
   {
    "genre": "体育 / 剧情",
@@ -138,29 +129,20 @@
   {
    "title": "勇敢者游戏3：失控世界",
    "releaseDate": "2027-01-09",
-   "genre": "喜剧 / 动作 / 奇幻",
+   "genre": "动作 / 冒险 / 喜剧",
    "region": "美国",
-   "summary": "杰克·卡斯丹执导，道恩·强森、杰克·布莱克、凯伦·吉兰、凯文·哈特、丹尼·德维托、奥卡菲娜主演。游戏程序崩盘破次元入侵，经典角色闯进现实却卡在「试玩模式」疯狂出 bug，都市秒变真人冒险副本；斯宾塞率小队重返游戏，直面前所未有的危机。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/34927979/"
+   "summary": "系列十年收官作，杰克·卡斯丹执导，道恩·强森、杰克·布莱克、凯文·哈特、凯伦·吉兰原班回归。这次游戏角色与猛兽反向闯入现实都市，勇敢者小队最后一次集结迎战终极关卡，内地1月9日上映。",
+   "sourceName": "猫眼电影",
+   "sourceUrl": "https://m.maoyan.com/asgard/news/20457207"
   },
   {
-   "title": "暮光之城",
+   "title": "暮光之城全系列（五部连映）",
    "releaseDate": "2027-01-13",
-   "genre": "剧情 / 爱情 / 惊悚",
+   "genre": "奇幻 / 爱情",
    "region": "美国",
-   "summary": "系列重映（2009 年 11 月 25 日曾在内地上映）。凯瑟琳·哈德威克执导，克里斯汀·斯图尔特、罗伯特·帕丁森主演。少女贝拉随父亲搬到小镇，在学校结识神秘的爱德华，逐渐卷入吸血鬼家族与小镇接连发生的死亡事件。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/2268359/"
-  },
-  {
-   "title": "暮光之城2：新月",
-   "releaseDate": "2027-01-14",
-   "genre": "剧情 / 爱情 / 惊悚",
-   "region": "美国",
-   "summary": "系列重映。克里斯·韦兹执导，克里斯汀·斯图尔特、罗伯特·帕丁森、泰勒·洛特纳主演。贝拉 18 岁生日派对后被爱德华提出分手，转而与好友雅各布走近，同时意大利吸血鬼王族盯上了她。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/3148027/"
+   "summary": "小说推出20周年纪念，五部无删剪版接力登陆内地院线：《暮光之城（20周年重逢版）》1月13日、《新月》1月14日、《月食》1月15日、《破晓（上）》1月21日、《破晓（下）》1月22日，首部含约5分钟主创圆桌访谈。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/044/318.htm"
   },
   {
    "genre": "动画 / 武侠",
@@ -199,22 +181,13 @@
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027"
   },
   {
-   "title": "暮光之城3：月食",
-   "releaseDate": "2027-01-15",
-   "genre": "剧情 / 爱情 / 惊悚",
-   "region": "美国",
-   "summary": "系列重映。大卫·斯雷德执导，克里斯汀·斯图尔特、罗伯特·帕丁森、泰勒·洛特纳主演。贝拉面临毕业与婚姻分歧，雅各布示爱被拒，库伦家族的旧敌维多利亚带着新生儿军团前来复仇。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/3289086/"
-  },
-  {
-   "title": "奇迹男孩",
+   "title": "奇迹男孩（十周年重映）",
    "releaseDate": "2027-01-16",
-   "genre": "剧情 / 家庭 / 儿童",
-   "region": "美国 / 中国香港",
-   "summary": "重映（曾于2018年1月19日内地上映）。斯蒂芬·卓博斯基执导，雅各布·特伦布莱、朱莉娅·罗伯茨、欧文·威尔逊主演。天生面部畸形的10岁男孩奥吉一直戴着头盔、由母亲在家授课，进入公立学校后必须学会与家人以外的人相处。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/26787574/"
+   "genre": "剧情 / 家庭",
+   "region": "美国",
+   "summary": "斯蒂芬·卓博斯基执导，雅各布·特伦布莱、朱莉娅·罗伯茨、欧文·威尔逊主演，改编自R.J.帕拉西奥同名小说。天生面部缺陷的奥吉第一次走进普通校园，在家人与朋友的善意中学会接纳自己；曾获奥斯卡最佳化妆与发型设计提名，1月16日内地十周年重映。",
+   "sourceName": "猫眼电影",
+   "sourceUrl": "https://m.maoyan.com/asgard/news/21046086"
   },
   {
    "genre": "剧情",
@@ -226,22 +199,13 @@
    "title": "我们的太空"
   },
   {
-   "title": "暮光之城4：破晓(上)",
-   "releaseDate": "2027-01-21",
-   "genre": "剧情 / 爱情 / 惊悚",
-   "region": "美国",
-   "summary": "系列重映（2012 年 10 月 23 日曾在内地上映）。比尔·康顿执导，罗伯特·帕丁森、克里斯汀·斯图尔特主演。贝拉与爱德华成婚度蜜月后怀孕，狼族担心胎儿威胁族人决定除掉它。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/3289081/"
-  },
-  {
-   "title": "暮光之城4：破晓(下)",
-   "releaseDate": "2027-01-22",
-   "genre": "剧情 / 爱情 / 惊悚",
-   "region": "美国",
-   "summary": "系列重映。比尔·康顿执导，克里斯汀·斯图尔特、罗伯特·帕丁森主演。贝拉学习控制吸血鬼本能、抚养女儿蕾妮斯梅，离群索居的秘密被窥见后引来族内清算。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/4889554/"
+   "title": "Ice Age: Boiling Point（冰河世纪系列新作）",
+   "releaseDate": "2027-02-05",
+   "genre": "动画 / 家庭",
+   "region": "美国（北美上映）",
+   "summary": "《冰河世纪》系列第六部主线作品，雷·罗马诺、约翰·雷吉扎莫、丹尼斯·利里、奎恩·拉蒂法回归配音，北美定档2月5日，内地档期待定。",
+   "sourceName": "CineMixtape",
+   "sourceUrl": "https://cinemixtape.com/movies-coming-in-2027/"
   },
   {
    "genre": "科幻",
@@ -271,6 +235,15 @@
    "title": "熊出没·我们"
   },
   {
+   "title": "纳尼亚：魔法师的外甥",
+   "releaseDate": "2027-02-12",
+   "genre": "奇幻 / 冒险",
+   "region": "美国（北美上映）",
+   "summary": "格蕾塔·葛韦格执导，改编自C.S.刘易斯《纳尼亚传奇》起源篇，艾玛·麦基、凯瑞·穆里根、丹尼尔·克雷格、梅丽尔·斯特里普参演。北美2月12日影院上映（2月10日起IMAX预览），内地档期待定。",
+   "sourceName": "CineMixtape",
+   "sourceUrl": "https://cinemixtape.com/movies-coming-in-2027/"
+  },
+  {
    "title": "三更回魂",
    "releaseDate": "2027-02-14",
    "genre": "恐怖 / 悬疑",
@@ -278,16 +251,7 @@
    "summary": "姜宣伊执导，王宇、孙爽、郭明远等主演，官宣定档2月14日。",
    "sourceName": "2027年中国大陆电影作品列表",
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027"
-  },
-  {
-   "title": "守密者",
-   "releaseDate": "待定",
-   "genre": "剧情",
-   "region": "中国大陆",
-   "summary": "张艺谋执导，光线传媒出品。豆瓣标注2027年2月上映，具体日期待定，剧情与演员信息以官方后续公布为准。",
-   "sourceName": "豆瓣电影",
-   "sourceUrl": "https://movie.douban.com/subject/37497264/"
   }
  ],
- "updatedAt": "2026-12-27"
+ "updatedAt": "2026-12-28"
 }
