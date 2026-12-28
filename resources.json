@@ -349,6 +349,1206 @@
    "linkText": "京东官网",
    "summary": "京东官方免费试用频道可申请试用商品，中签后按规则提交报告。",
    "title": "京东免费试用：官方试用频道参与方法"
+  },
+  {
+   "id": "tut-c1462960b7",
+   "category": "tutorial",
+   "title": "教程：Git 入门：init、add、commit 三步存档",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】把文件夹变成仓库，改动先暂存再提交，随时能回看历史。",
+   "content": "把文件夹变成仓库，改动先暂存再提交，随时能回看历史。\n\n要点：\n• git init 初始化\n• git add . 暂存\n• git commit -m 写清改了什么\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Git 官方文档",
+   "link": "https://git-scm.com/book/zh/v2",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-1786fe852b",
+   "category": "tutorial",
+   "title": "教程：Git 分支入门：branch 与 merge 不打架",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】新功能开分支做，做完合回主线，主线一直能用。",
+   "content": "新功能开分支做，做完合回主线，主线一直能用。\n\n要点：\n• git switch -c 新分支\n• 提交后切回 main\n• git merge 合并\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Git 官方文档",
+   "link": "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%88%86%E6%94%AF%E7%9A%84%E6%96%B0%E5%BB%BA%E4%B8%8E%E5%90%88%E5%B9%B6",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-424b182d35",
+   "category": "tutorial",
+   "title": "教程：Git 撤销改动：restore 与 reset 分清",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】没提交的改动用 restore 丢弃，已提交的用 revert 更安全。",
+   "content": "没提交的改动用 restore 丢弃，已提交的用 revert 更安全。\n\n要点：\n• restore 丢工作区改动\n• revert 生成反向提交\n• reset --hard 谨慎用\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Git 官方文档",
+   "link": "https://git-scm.com/docs/git-restore",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-86fd24f8bb",
+   "category": "tutorial",
+   "title": "教程：GitHub 推送与拉取：push、pull、clone",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】本地仓库和远程同步的三个基本动作。",
+   "content": "本地仓库和远程同步的三个基本动作。\n\n要点：\n• clone 下载仓库\n• push 上传提交\n• pull 拉取并合并\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：GitHub 官方文档",
+   "link": "https://docs.github.com/zh/get-started/using-git/pushing-commits-to-a-remote-repository",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-6988fd1323",
+   "category": "tutorial",
+   "title": "教程：GitHub Pull Request 协作流程",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】改代码先开分支，提 PR 让人 review 再合并。",
+   "content": "改代码先开分支，提 PR 让人 review 再合并。\n\n要点：\n• fork 或分支\n• 推送后开 PR\n• 写清改动和测试\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：GitHub 官方文档",
+   "link": "https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7f696a6713",
+   "category": "tutorial",
+   "title": "教程：.gitignore 写法：别把垃圾文件提交上去",
+   "date": "2026-12-28",
+   "summary": "【Git/GitHub】忽略日志、依赖目录和密钥文件，仓库更干净。",
+   "content": "忽略日志、依赖目录和密钥文件，仓库更干净。\n\n要点：\n• 一行一个规则\n• *.log 通配\n• 已跟踪文件需 git rm --cached\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Git 官方文档",
+   "link": "https://git-scm.com/docs/gitignore",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c7ba68b1fd",
+   "category": "tutorial",
+   "title": "教程：Markdown 表格与任务列表",
+   "date": "2026-12-28",
+   "summary": "【Markdown】用竖线画表格，用 - [ ] 做待办清单。",
+   "content": "用竖线画表格，用 - [ ] 做待办清单。\n\n要点：\n• 表头下加 --- 分隔\n• 冒号控制对齐\n• 任务列表可勾选\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Markdown Guide",
+   "link": "https://www.markdownguide.org/extended-syntax/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-cc9a38dad2",
+   "category": "tutorial",
+   "title": "教程：Markdown 链接、图片与引用块",
+   "date": "2026-12-28",
+   "summary": "【Markdown】方括号加圆括号是链接，前面加感叹号变图片。",
+   "content": "方括号加圆括号是链接，前面加感叹号变图片。\n\n要点：\n• [文字](地址)\n• ![说明](图片地址)\n• > 开头是引用\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Markdown Guide",
+   "link": "https://www.markdownguide.org/basic-syntax/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-0b78794204",
+   "category": "tutorial",
+   "title": "教程：Markdown 代码块与语法高亮",
+   "date": "2026-12-28",
+   "summary": "【Markdown】三个反引号包住代码，后面写语言名自动高亮。",
+   "content": "三个反引号包住代码，后面写语言名自动高亮。\n\n要点：\n• ```python 开头\n• 行内代码用单个反引号\n• 注意转义\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Markdown Guide",
+   "link": "https://www.markdownguide.org/extended-syntax/#fenced-code-blocks",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-4cdb7964f3",
+   "category": "tutorial",
+   "title": "教程：用 Markdown 写 README 让项目好看",
+   "date": "2026-12-28",
+   "summary": "【Markdown】标题、徽章、截图、安装步骤，README 是项目门面。",
+   "content": "标题、徽章、截图、安装步骤，README 是项目门面。\n\n要点：\n• 一句话介绍\n• 安装与使用示例\n• 许可证说明\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：GitHub 官方文档",
+   "link": "https://docs.github.com/zh/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-fda8d7b220",
+   "category": "tutorial",
+   "title": "教程：Markdown 脚注与目录生成",
+   "date": "2026-12-28",
+   "summary": "【Markdown】长文加脚注和锚点目录，阅读体验好很多。",
+   "content": "长文加脚注和锚点目录，阅读体验好很多。\n\n要点：\n• [^1] 脚注标记\n• 标题自动生成锚点\n• 目录用链接列表\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Markdown Guide",
+   "link": "https://www.markdownguide.org/extended-syntax/#footnotes",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-b63688c72f",
+   "category": "tutorial",
+   "title": "教程：Typora/Obsidian 笔记双链入门",
+   "date": "2026-12-28",
+   "summary": "【Markdown】双中括号链接笔记，知识自然连成网。",
+   "content": "双中括号链接笔记，知识自然连成网。\n\n要点：\n• [[笔记名]] 建链\n• 反向链接看引用\n• 图谱看结构\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Obsidian 帮助",
+   "link": "https://help.obsidian.md/Linking+notes+and+files/Internal+links",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-1746f04a83",
+   "category": "tutorial",
+   "title": "教程：DNS 记录大全：A、AAAA、CNAME、MX、TXT",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】不同记录各管一件事，配网站和邮箱都要懂。",
+   "content": "不同记录各管一件事，配网站和邮箱都要懂。\n\n要点：\n• A 指 IPv4\n• CNAME 指域名\n• MX 管邮件\n• TXT 做验证\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/dns/dns-records/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a77783eb99",
+   "category": "tutorial",
+   "title": "教程：域名解析生效慢？TTL 是什么",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】改解析后要等缓存过期，TTL 决定等多久。",
+   "content": "改解析后要等缓存过期，TTL 决定等多久。\n\n要点：\n• 改前先调小 TTL\n• 用 dig/nslookup 查\n• 各地生效不一致\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/dns/what-is-dns/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-59562eb8f2",
+   "category": "tutorial",
+   "title": "教程：HTTPS 证书入门：Let's Encrypt 免费签发",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】免费自动续期的证书，让网站有小锁头。",
+   "content": "免费自动续期的证书，让网站有小锁头。\n\n要点：\n• 验证域名所有权\n• 90 天有效自动续\n• certbot 一键部署\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Let's Encrypt",
+   "link": "https://letsencrypt.org/zh-cn/getting-started/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-ac3be39ea0",
+   "category": "tutorial",
+   "title": "教程：子域名规划：www、blog、api 怎么分",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】一个域名拆多个子站，互不干扰。",
+   "content": "一个域名拆多个子站，互不干扰。\n\n要点：\n• www 主站\n• blog 博客\n• api 接口\n• 各自独立解析\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/dns/glossary/what-is-a-subdomain/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-fac6a65edb",
+   "category": "tutorial",
+   "title": "教程：域名邮箱配置：MX 与 SPF 防冒充",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】用自己域名收发邮件，配好 SPF 减少进垃圾箱。",
+   "content": "用自己域名收发邮件，配好 SPF 减少进垃圾箱。\n\n要点：\n• MX 指向邮件服务\n• SPF 声明发信源\n• DKIM 签名\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/dns/dns-records/dns-spf-record/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-20408f918d",
+   "category": "tutorial",
+   "title": "教程：WHOIS 与域名隐私保护",
+   "date": "2026-12-28",
+   "summary": "【域名DNS】查域名归属和到期时间，开启隐私保护藏个人信息。",
+   "content": "查域名归属和到期时间，开启隐私保护藏个人信息。\n\n要点：\n• 到期前续费\n• 隐私保护隐藏联系方式\n• 防抢注\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：ICANN",
+   "link": "https://www.icann.org/resources/pages/whois-2013-05-03-zh",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-55560adac2",
+   "category": "tutorial",
+   "title": "教程：静态网站是什么：HTML+CSS+JS 就够了",
+   "date": "2026-12-28",
+   "summary": "【建站】不用服务器程序，文件直接托管，便宜又快。",
+   "content": "不用服务器程序，文件直接托管，便宜又快。\n\n要点：\n• 页面是文件\n• CDN 分发\n• 适合博客和展示站\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-1f2108487a",
+   "category": "tutorial",
+   "title": "教程：GitHub Pages 自定义域名绑定",
+   "date": "2026-12-28",
+   "summary": "【建站】把买的域名指向 Pages，免费 HTTPS。",
+   "content": "把买的域名指向 Pages，免费 HTTPS。\n\n要点：\n• DNS 加 CNAME/A 记录\n• 仓库设置填域名\n• 勾选强制 HTTPS\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：GitHub 官方文档",
+   "link": "https://docs.github.com/zh/pages/configuring-a-custom-domain-for-your-github-pages-site",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7c88de43c3",
+   "category": "tutorial",
+   "title": "教程：Cloudflare Pages 部署静态站",
+   "date": "2026-12-28",
+   "summary": "【建站】连 Git 仓库自动构建，全球 CDN 加速。",
+   "content": "连 Git 仓库自动构建，全球 CDN 加速。\n\n要点：\n• 导入仓库\n• 填构建命令\n• 每次推送自动部署\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 文档",
+   "link": "https://developers.cloudflare.com/pages/get-started/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-f6f7497834",
+   "category": "tutorial",
+   "title": "教程：网站速度优化：图片压缩与懒加载",
+   "date": "2026-12-28",
+   "summary": "【建站】图片是拖慢页面的头号元凶，压缩加懒加载立竿见影。",
+   "content": "图片是拖慢页面的头号元凶，压缩加懒加载立竿见影。\n\n要点：\n• WebP 格式\n• loading=lazy\n• 预加载首屏资源\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：web.dev",
+   "link": "https://web.dev/learn/performance",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-0b81fed514",
+   "category": "tutorial",
+   "title": "教程：SEO 基础：标题、描述与 sitemap",
+   "date": "2026-12-28",
+   "summary": "【建站】让搜索引擎看懂你的页面，标题描述最关键。",
+   "content": "让搜索引擎看懂你的页面，标题描述最关键。\n\n要点：\n• 每页独立 title\n• meta description\n• 提交 sitemap\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google 搜索中心",
+   "link": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-cn",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e52082137d",
+   "category": "tutorial",
+   "title": "教程：网站统计入门：看懂访问量",
+   "date": "2026-12-28",
+   "summary": "【建站】装个统计代码，知道谁来、看什么、从哪来。",
+   "content": "装个统计代码，知道谁来、看什么、从哪来。\n\n要点：\n• 页面浏览量\n• 来源渠道\n• 热门页面\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google Analytics 帮助",
+   "link": "https://support.google.com/analytics/answer/10089681?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e35f9dfef3",
+   "category": "tutorial",
+   "title": "教程：Python 入门：变量、循环与函数",
+   "date": "2026-12-28",
+   "summary": "【Python】从打印到写函数，官方教程循序渐进。",
+   "content": "从打印到写函数，官方教程循序渐进。\n\n要点：\n• 缩进定代码块\n• for/while 循环\n• def 定义函数\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Python 官方教程",
+   "link": "https://docs.python.org/zh-cn/3/tutorial/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-f41607a516",
+   "category": "tutorial",
+   "title": "教程：Python 虚拟环境 venv 隔离依赖",
+   "date": "2026-12-28",
+   "summary": "【Python】每个项目一个环境，包版本不打架。",
+   "content": "每个项目一个环境，包版本不打架。\n\n要点：\n• python -m venv .venv\n• 激活后 pip install\n• requirements.txt 锁定\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Python 官方文档",
+   "link": "https://docs.python.org/zh-cn/3/library/venv.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-6f432a5ae5",
+   "category": "tutorial",
+   "title": "教程：pip 包管理与国内镜像加速",
+   "date": "2026-12-28",
+   "summary": "【Python】装包慢多半是网络问题，换镜像源解决。",
+   "content": "装包慢多半是网络问题，换镜像源解决。\n\n要点：\n• pip install 包名\n• -i 指定镜像\n• pip freeze 导出清单\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：pip 文档",
+   "link": "https://pip.pypa.io/en/stable/user_guide/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a7d9a154c7",
+   "category": "tutorial",
+   "title": "教程：Python 文件读写与 JSON 处理",
+   "date": "2026-12-28",
+   "summary": "【Python】读文本、写文件、解析 JSON 是日常基本功。",
+   "content": "读文本、写文件、解析 JSON 是日常基本功。\n\n要点：\n• with open 自动关闭\n• json.load/dump\n• 注意编码 utf-8\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Python 官方教程",
+   "link": "https://docs.python.org/zh-cn/3/tutorial/inputoutput.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7458b8a52b",
+   "category": "tutorial",
+   "title": "教程：Python 爬虫礼仪：robots 与请求间隔",
+   "date": "2026-12-28",
+   "summary": "【Python】抓数据先看 robots 协议，别把人家网站打挂。",
+   "content": "抓数据先看 robots 协议，别把人家网站打挂。\n\n要点：\n• 遵守 robots.txt\n• 加请求间隔\n• 带正常 UA\n• 不抓隐私数据\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Python 官方文档",
+   "link": "https://docs.python.org/zh-cn/3/library/urllib.robotparser.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-06af9a437d",
+   "category": "tutorial",
+   "title": "教程：Python 自动化办公：批量改文件名",
+   "date": "2026-12-28",
+   "summary": "【Python】pathlib 遍历文件夹，几十行搞定批量重命名。",
+   "content": "pathlib 遍历文件夹，几十行搞定批量重命名。\n\n要点：\n• Path.glob 找文件\n• rename 改名\n• 先打印预览再执行\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Python 官方文档",
+   "link": "https://docs.python.org/zh-cn/3/library/pathlib.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-b4fd084687",
+   "category": "tutorial",
+   "title": "教程：JavaScript 入门：变量、函数与数组",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】网页交互的语言，先掌握基础语法。",
+   "content": "网页交互的语言，先掌握基础语法。\n\n要点：\n• let/const 声明\n• 箭头函数\n• 数组 map/filter\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-840be8f643",
+   "category": "tutorial",
+   "title": "教程：DOM 操作：选中元素改内容",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】JS 通过 DOM 读写页面，按钮点击、动态列表都靠它。",
+   "content": "JS 通过 DOM 读写页面，按钮点击、动态列表都靠它。\n\n要点：\n• querySelector 选中\n• textContent 改文字\n• addEventListener 绑事件\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/API/Document_Object_Model/Introduction",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-0b4b8f4d48",
+   "category": "tutorial",
+   "title": "教程：fetch 请求接口与 async/await",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】向服务器拿数据，异步写法别再回调地狱。",
+   "content": "向服务器拿数据，异步写法别再回调地狱。\n\n要点：\n• await fetch(url)\n• res.json() 解析\n• try/catch 处理失败\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API/Using_Fetch",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-17fbf5621e",
+   "category": "tutorial",
+   "title": "教程：localStorage 本地存储入门",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】把设置和草稿存在浏览器，刷新不丢。",
+   "content": "把设置和草稿存在浏览器，刷新不丢。\n\n要点：\n• setItem/getItem\n• 只能存字符串\n• JSON 序列化对象\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/API/Window/localStorage",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-cc3dcd2e13",
+   "category": "tutorial",
+   "title": "教程：JSON 是什么：前后端通用数据格式",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】键值对文本，几乎所有接口都用它传数据。",
+   "content": "键值对文本，几乎所有接口都用它传数据。\n\n要点：\n• 键必须双引号\n• JSON.parse/stringify\n• 注意尾逗号\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Core/Scripting/JSON",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-4b6da120c4",
+   "category": "tutorial",
+   "title": "教程：正则表达式入门：匹配手机号邮箱",
+   "date": "2026-12-28",
+   "summary": "【JavaScript】用模式匹配文本，校验表单、提取信息都好用。",
+   "content": "用模式匹配文本，校验表单、提取信息都好用。\n\n要点：\n• \\d 数字\n• + 一个以上\n• test() 校验\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_expressions",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e7694fc2fb",
+   "category": "tutorial",
+   "title": "教程：HTML 语义化标签：header、main、footer",
+   "date": "2026-12-28",
+   "summary": "【前端】用对标签，搜索引擎和读屏软件都懂你的页面。",
+   "content": "用对标签，搜索引擎和读屏软件都懂你的页面。\n\n要点：\n• header 头部\n• main 主体\n• article 独立内容\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Glossary/Semantics",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-29a7c33756",
+   "category": "tutorial",
+   "title": "教程：CSS Flexbox 布局一图流",
+   "date": "2026-12-28",
+   "summary": "【前端】一维排列神器，导航栏、卡片行都靠它。",
+   "content": "一维排列神器，导航栏、卡片行都靠它。\n\n要点：\n• display:flex\n• justify-content 主轴\n• align-items 交叉轴\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_flexible_box_layout",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c498bfeced",
+   "category": "tutorial",
+   "title": "教程：CSS Grid 网格布局入门",
+   "date": "2026-12-28",
+   "summary": "【前端】二维布局，照片墙、仪表盘排版利器。",
+   "content": "二维布局，照片墙、仪表盘排版利器。\n\n要点：\n• grid-template-columns 定列\n• gap 间距\n• fr 等分\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_grid_layout",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-14ee380f3c",
+   "category": "tutorial",
+   "title": "教程：响应式设计：媒体查询适配手机",
+   "date": "2026-12-28",
+   "summary": "【前端】一套页面适配所有屏幕，手机优先。",
+   "content": "一套页面适配所有屏幕，手机优先。\n\n要点：\n• @media (max-width:600px)\n• 相对单位 rem/%\n• viewport meta\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_media_queries/Using_media_queries",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7ba014d13f",
+   "category": "tutorial",
+   "title": "教程：CSS 变量与深色模式",
+   "date": "2026-12-28",
+   "summary": "【前端】颜色抽成变量，一键切换深浅主题。",
+   "content": "颜色抽成变量，一键切换深浅主题。\n\n要点：\n• --color 定义\n• var() 引用\n• prefers-color-scheme 检测\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Using_CSS_custom_properties",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-6f757ee1ef",
+   "category": "tutorial",
+   "title": "教程：表单校验与无障碍基础",
+   "date": "2026-12-28",
+   "summary": "【前端】required、type=email 先用浏览器自带校验。",
+   "content": "required、type=email 先用浏览器自带校验。\n\n要点：\n• label 关联输入框\n• 错误提示明确\n• 键盘可操作\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：MDN",
+   "link": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Extensions/Forms/Form_validation",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-29b333e2bd",
+   "category": "tutorial",
+   "title": "教程：Linux 常用命令 20 个",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】ls、cd、cp、mv、rm，终端生存包。",
+   "content": "ls、cd、cp、mv、rm，终端生存包。\n\n要点：\n• ls -la 看详情\n• cp -r 复制目录\n• rm -rf 千万小心\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：菜鸟教程",
+   "link": "https://www.runoob.com/linux/linux-command-manual.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-322867c80a",
+   "category": "tutorial",
+   "title": "教程：文件权限 chmod 与 chown",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】rwx 三组权限，755 和 644 最常见。",
+   "content": "rwx 三组权限，755 和 644 最常见。\n\n要点：\n• chmod +x 加执行\n• 属主/组/其他人\n• 脚本要执行权限\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：菜鸟教程",
+   "link": "https://www.runoob.com/linux/linux-file-attr-permission.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-aabb125fa1",
+   "category": "tutorial",
+   "title": "教程：grep、find、管道组合技",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】文本搜索加管道串联，日志排查神器。",
+   "content": "文本搜索加管道串联，日志排查神器。\n\n要点：\n• grep -r 递归搜\n• find 按名找\n• | 把输出喂给下个命令\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：菜鸟教程",
+   "link": "https://www.runoob.com/linux/linux-comm-grep.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-589ffb6593",
+   "category": "tutorial",
+   "title": "教程：SSH 远程登录与密钥免密",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】密钥登录比密码安全，服务器管理必备。",
+   "content": "密钥登录比密码安全，服务器管理必备。\n\n要点：\n• ssh-keygen 生成\n• 公钥放服务器\n• 私钥别外传\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：SSH Academy",
+   "link": "https://www.ssh.com/academy/ssh/key",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-aa443429ad",
+   "category": "tutorial",
+   "title": "教程：systemd 服务管理 systemctl",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】开机自启、重启服务、看日志一条命令。",
+   "content": "开机自启、重启服务、看日志一条命令。\n\n要点：\n• systemctl status/start/enable\n• journalctl 看日志\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：systemd 手册",
+   "link": "https://www.freedesktop.org/software/systemd/man/systemctl.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7da1b97f5b",
+   "category": "tutorial",
+   "title": "教程：磁盘与内存查看：df、du、free、top",
+   "date": "2026-12-28",
+   "summary": "【Linux命令】服务器卡了先看这四个命令定位问题。",
+   "content": "服务器卡了先看这四个命令定位问题。\n\n要点：\n• df -h 磁盘\n• du -sh 目录大小\n• top 实时进程\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：菜鸟教程",
+   "link": "https://www.runoob.com/linux/linux-comm-df.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-85ff3b6fef",
+   "category": "tutorial",
+   "title": "教程：Docker 入门：镜像、容器、仓库",
+   "date": "2026-12-28",
+   "summary": "【Docker】把应用和环境打包，到哪运行都一样。",
+   "content": "把应用和环境打包，到哪运行都一样。\n\n要点：\n• image 是模板\n• container 是实例\n• docker run 启动\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker 官方文档",
+   "link": "https://docs.docker.com/get-started/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-b34d8a2520",
+   "category": "tutorial",
+   "title": "教程：写 Dockerfile 打包自己的应用",
+   "date": "2026-12-28",
+   "summary": "【Docker】FROM、COPY、CMD 三行起步。",
+   "content": "FROM、COPY、CMD 三行起步。\n\n要点：\n• 选基础镜像\n• 复制代码\n• 暴露端口\n• 分层缓存加速构建\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker 官方文档",
+   "link": "https://docs.docker.com/build/building/packaging/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-38400cb92e",
+   "category": "tutorial",
+   "title": "教程：Docker Compose 编排多容器",
+   "date": "2026-12-28",
+   "summary": "【Docker】一个 yaml 文件拉起网站+数据库。",
+   "content": "一个 yaml 文件拉起网站+数据库。\n\n要点：\n• services 定义服务\n• volumes 持久化\n• docker compose up -d\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker 官方文档",
+   "link": "https://docs.docker.com/compose/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-d0255c55e6",
+   "category": "tutorial",
+   "title": "教程：Docker 数据卷与端口映射",
+   "date": "2026-12-28",
+   "summary": "【Docker】容器删了数据还在，靠 volume；访问靠 -p 映射。",
+   "content": "容器删了数据还在，靠 volume；访问靠 -p 映射。\n\n要点：\n• -v 挂载目录\n• -p 8080:80\n• 命名卷好管理\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker 官方文档",
+   "link": "https://docs.docker.com/engine/storage/volumes/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-765dca2ec2",
+   "category": "tutorial",
+   "title": "教程：常用镜像速查：nginx、mysql、redis",
+   "date": "2026-12-28",
+   "summary": "【Docker】官方镜像开箱即用，别自己从零装。",
+   "content": "官方镜像开箱即用，别自己从零装。\n\n要点：\n• 看官方标识\n• 固定版本号\n• 读镜像说明配环境变量\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker Hub",
+   "link": "https://hub.docker.com/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-8b3f5ab502",
+   "category": "tutorial",
+   "title": "教程：清理 Docker 占用空间",
+   "date": "2026-12-28",
+   "summary": "【Docker】旧镜像容器吃磁盘，prune 一键清理。",
+   "content": "旧镜像容器吃磁盘，prune 一键清理。\n\n要点：\n• docker system df 看占用\n• image prune 清悬空\n• 谨慎 --all\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Docker 官方文档",
+   "link": "https://docs.docker.com/engine/manage-resources/pruning/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-8ba2d6b414",
+   "category": "tutorial",
+   "title": "教程：VS Code 快捷键速成",
+   "date": "2026-12-28",
+   "summary": "【VS Code】Ctrl+P 打开文件、Ctrl+Shift+P 命令面板，先记这俩。",
+   "content": "Ctrl+P 打开文件、Ctrl+Shift+P 命令面板，先记这俩。\n\n要点：\n• Ctrl+/ 注释\n• Alt+↑↓ 移行\n• F2 重命名符号\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-9609232c3c",
+   "category": "tutorial",
+   "title": "教程：VS Code 插件精选：格式化与 Git 增强",
+   "date": "2026-12-28",
+   "summary": "【VS Code】Prettier 格式化、GitLens 看历史，装对插件效率翻倍。",
+   "content": "Prettier 格式化、GitLens 看历史，装对插件效率翻倍。\n\n要点：\n• 只装可信发布者\n• 别装太多拖慢\n• 工作区推荐插件\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-d0fb4a6883",
+   "category": "tutorial",
+   "title": "教程：VS Code 调试断点入门",
+   "date": "2026-12-28",
+   "summary": "【VS Code】打断点单步走，比 print 猜 bug 快。",
+   "content": "打断点单步走，比 print 猜 bug 快。\n\n要点：\n• 行号旁点断点\n• F5 启动\n• 看变量面板\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/docs/debugtest/debugging",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7c637ec11b",
+   "category": "tutorial",
+   "title": "教程：VS Code 远程开发 SSH",
+   "date": "2026-12-28",
+   "summary": "【VS Code】本地界面编辑服务器代码，体验像本地。",
+   "content": "本地界面编辑服务器代码，体验像本地。\n\n要点：\n• 装 Remote-SSH\n• 配密钥\n• 文件在服务器上\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/docs/remote/ssh",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-47694d85dd",
+   "category": "tutorial",
+   "title": "教程：VS Code 代码片段 Snippets",
+   "date": "2026-12-28",
+   "summary": "【VS Code】常用代码块存成片段，敲缩写自动展开。",
+   "content": "常用代码块存成片段，敲缩写自动展开。\n\n要点：\n• JSON 定义片段\n• $1 跳转占位\n• 按语言分开\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/docs/editing/userdefinedsnippets",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-aef88885f4",
+   "category": "tutorial",
+   "title": "教程：VS Code 设置同步与配置文件",
+   "date": "2026-12-28",
+   "summary": "【VS Code】换电脑登录账号同步设置插件。",
+   "content": "换电脑登录账号同步设置插件。\n\n要点：\n• settings.json 手改\n• 工作区设置覆盖全局\n• 开启同步\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：VS Code 官方",
+   "link": "https://code.visualstudio.com/docs/configure/settings",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-b4f196df10",
+   "category": "tutorial",
+   "title": "教程：Excel VLOOKUP 与 XLOOKUP 查找",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】按编号查信息，XLOOKUP 是新一代更简单。",
+   "content": "按编号查信息，XLOOKUP 是新一代更简单。\n\n要点：\n• 查找值、范围、返回列\n• 精确匹配\n• 查不到用 IFNA 兜底\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/xlookup-%E5%87%BD%E6%95%B0-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-ee26673b23",
+   "category": "tutorial",
+   "title": "教程：Excel 数据透视表三分钟汇总",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】拖拽字段自动分类汇总，不用写公式。",
+   "content": "拖拽字段自动分类汇总，不用写公式。\n\n要点：\n• 行放分类\n• 值放金额\n• 筛选器切月份\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/%E5%88%9B%E5%BB%BA%E6%95%B0%E6%8D%AE%E9%80%8F%E8%A7%86%E8%A1%A8%E6%9D%A5%E5%88%86%E6%9E%90%E5%B7%A5%E4%BD%9C%E8%A1%A8%E6%95%B0%E6%8D%AE-a9a84538-bfe9-40a9-a8e9-f99134456576",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-1b27a927e8",
+   "category": "tutorial",
+   "title": "教程：Excel 条件格式高亮异常值",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】大于某值自动变红，数据问题一眼看到。",
+   "content": "大于某值自动变红，数据问题一眼看到。\n\n要点：\n• 色阶看分布\n• 数据条比大小\n• 公式规则最灵活\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/%E4%BD%BF%E7%94%A8%E6%9D%A1%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%AA%81%E5%87%BA%E6%98%BE%E7%A4%BA%E4%BF%A1%E6%81%AF-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-0813a5dcce",
+   "category": "tutorial",
+   "title": "教程：Word 样式与自动目录",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】标题套样式，目录自动生成页码。",
+   "content": "标题套样式，目录自动生成页码。\n\n要点：\n• 标题1/2/3 分级\n• 引用-目录\n• 更新域刷新\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/%E6%8F%92%E5%85%A5%E7%9B%AE%E5%BD%95-882e8564-0edb-435e-84b5-1d8552ccf0c0",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-edc83f23f3",
+   "category": "tutorial",
+   "title": "教程：PPT 母版统一风格",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】改母版一处，全册页眉字体一起变。",
+   "content": "改母版一处，全册页眉字体一起变。\n\n要点：\n• 视图-幻灯片母版\n• 统一字体配色\n• 版式复用\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/%E4%BB%80%E4%B9%88%E6%98%AF%E5%B9%BB%E7%81%AF%E7%89%87%E6%AF%8D%E7%89%88-9cabb6fa-e4f3-46b7-8b7e-2c6554068438",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-497e16ecbd",
+   "category": "tutorial",
+   "title": "教程：Office 快捷键与快速访问工具栏",
+   "date": "2026-12-28",
+   "summary": "【Excel/Office】Ctrl+S 保存、Ctrl+Z 撤销之外还有很多。",
+   "content": "Ctrl+S 保存、Ctrl+Z 撤销之外还有很多。\n\n要点：\n• F4 重复上一步\n• Alt 键提示\n• 常用功能钉工具栏\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/office/excel-%E4%B8%AD%E7%9A%84%E9%94%AE%E7%9B%98%E5%BF%AB%E6%8D%B7%E6%96%B9%E5%BC%8F-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-1aa4b3b0d6",
+   "category": "tutorial",
+   "title": "教程：手机摄影构图：三分法与留白",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】主体放交叉点，画面立刻不呆板。",
+   "content": "主体放交叉点，画面立刻不呆板。\n\n要点：\n• 开网格线\n• 地平线放三分处\n• 留白给呼吸感\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google 相册帮助",
+   "link": "https://support.google.com/photos/answer/6131416?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7cd7507663",
+   "category": "tutorial",
+   "title": "教程：夜景拍摄：稳住手机与曝光补偿",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】夜景模式要稳几秒，点击对焦后拉曝光。",
+   "content": "夜景模式要稳几秒，点击对焦后拉曝光。\n\n要点：\n• 靠墙借力\n• 点亮处测光\n• 别开闪光灯拍远景\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Apple 支持",
+   "link": "https://support.apple.com/zh-cn/108778",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e7d52bdc8f",
+   "category": "tutorial",
+   "title": "教程：人像模式虚化与光线方向",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】顺光柔和、侧光立体，逆光记得补曝光。",
+   "content": "顺光柔和、侧光立体，逆光记得补曝光。\n\n要点：\n• 窗边光最美\n• 虚化别开满\n• 眼神光看朝向\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Apple 支持",
+   "link": "https://support.apple.com/zh-cn/102284",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e1da08680e",
+   "category": "tutorial",
+   "title": "教程：手机修图基础：曝光、对比、裁剪",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】先裁剪构图，再调曝光，最后加一点饱和。",
+   "content": "先裁剪构图，再调曝光，最后加一点饱和。\n\n要点：\n• 直方图别溢出\n• 白平衡纠偏色\n• 锐化适度\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Adobe 帮助",
+   "link": "https://helpx.adobe.com/cn/lightroom-cc/using/edit-photos-mobile.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-364470bfbd",
+   "category": "tutorial",
+   "title": "教程：拍视频防抖与帧率选择",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】走动拍摄用广角加防抖，24/30/60 帧各有用途。",
+   "content": "走动拍摄用广角加防抖，24/30/60 帧各有用途。\n\n要点：\n• 双手握持慢移动\n• 60帧适合慢动作\n• 锁定曝光防闪烁\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Apple 支持",
+   "link": "https://support.apple.com/zh-cn/118230",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-3d3f0e588e",
+   "category": "tutorial",
+   "title": "教程：照片备份：云相册与本地双份",
+   "date": "2026-12-28",
+   "summary": "【手机摄影】手机丢了照片还在，自动备份要打开。",
+   "content": "手机丢了照片还在，自动备份要打开。\n\n要点：\n• WiFi 下备份\n• 定期导出硬盘\n• 检查备份状态\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google 相册帮助",
+   "link": "https://support.google.com/photos/answer/6193313?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-48d76090be",
+   "category": "tutorial",
+   "title": "教程：剪辑入门：粗剪、节奏与转场",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】先删废话拼顺序，再谈特效。",
+   "content": "先删废话拼顺序，再谈特效。\n\n要点：\n• 标记入出点\n• 镜头长短控节奏\n• 转场宁少勿滥\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Adobe 帮助",
+   "link": "https://helpx.adobe.com/cn/premiere-pro/using/editing-workflow.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-24975cfdad",
+   "category": "tutorial",
+   "title": "教程：字幕制作：自动识别加校对",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】自动字幕省时，专有名词要人工改。",
+   "content": "自动字幕省时，专有名词要人工改。\n\n要点：\n• 断句短一点\n• 字号够大\n• 加描边防看不清\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：YouTube 帮助",
+   "link": "https://support.google.com/youtube/answer/6373554?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-8c715e5001",
+   "category": "tutorial",
+   "title": "教程：配乐版权：用免费音乐库",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】热门歌不能随便用，平台音乐库最安全。",
+   "content": "热门歌不能随便用，平台音乐库最安全。\n\n要点：\n• 看授权范围\n• 保留出处\n• 商用另确认\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：YouTube 帮助",
+   "link": "https://support.google.com/youtube/answer/3376882?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a49d67edbc",
+   "category": "tutorial",
+   "title": "教程：导出参数：分辨率、码率、格式",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】1080p 配 8-12Mbps 适合大多数平台。",
+   "content": "1080p 配 8-12Mbps 适合大多数平台。\n\n要点：\n• H.264 通用\n• 竖屏 1080x1920\n• 帧率跟素材一致\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Adobe 帮助",
+   "link": "https://helpx.adobe.com/cn/media-encoder/using/export-settings-reference.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-6e14445248",
+   "category": "tutorial",
+   "title": "教程：调色基础：白平衡与曲线",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】先校正偏色，再谈风格滤镜。",
+   "content": "先校正偏色，再谈风格滤镜。\n\n要点：\n• 白平衡对齐\n• 曲线提暗部\n• 肤色别过饱和\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Adobe 帮助",
+   "link": "https://helpx.adobe.com/cn/premiere-pro/using/color-correction-adjustment.html",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c78d59a495",
+   "category": "tutorial",
+   "title": "教程：录屏教程视频制作要点",
+   "date": "2026-12-28",
+   "summary": "【视频剪辑】OBS 录屏加麦克风，教程视频标配。",
+   "content": "OBS 录屏加麦克风，教程视频标配。\n\n要点：\n• 场景切换\n• 降噪滤镜\n• 录前试音量\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：OBS 知识库",
+   "link": "https://obsproject.com/kb/quick-start-guide",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-f6bdd8a2b6",
+   "category": "tutorial",
+   "title": "教程：提示词写法：角色+任务+格式",
+   "date": "2026-12-28",
+   "summary": "【AI工具】说清身份、目标和输出格式，回答质量差很多。",
+   "content": "说清身份、目标和输出格式，回答质量差很多。\n\n要点：\n• 给示例\n• 分步骤\n• 限定长度和语气\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：OpenAI 文档",
+   "link": "https://platform.openai.com/docs/guides/prompt-engineering",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-04d3e8c068",
+   "category": "tutorial",
+   "title": "教程：AI 写作校对与改写技巧",
+   "date": "2026-12-28",
+   "summary": "【AI工具】让 AI 改通顺保留原意，别全盘重写。",
+   "content": "让 AI 改通顺保留原意，别全盘重写。\n\n要点：\n• 指定风格\n• 逐段改\n• 事实自己核对\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软 Copilot 支持",
+   "link": "https://support.microsoft.com/zh-cn/copilot",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-9e0c15c8f0",
+   "category": "tutorial",
+   "title": "教程：AI 生图提示词：主体+风格+光线",
+   "date": "2026-12-28",
+   "summary": "【AI工具】描述越具体画面越准，构图词很重要。",
+   "content": "描述越具体画面越准，构图词很重要。\n\n要点：\n• 主体细节\n• 画风媒介\n• 镜头角度\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：OpenAI 帮助",
+   "link": "https://help.openai.com/en/articles/6706460-dall-e-3",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-87d9cd7dca",
+   "category": "tutorial",
+   "title": "教程：用 AI 总结长文档与会议纪要",
+   "date": "2026-12-28",
+   "summary": "【AI工具】上传文档让它提要点，再追问细节。",
+   "content": "上传文档让它提要点，再追问细节。\n\n要点：\n• 先要大纲\n• 标出处页码\n• 数字人工复核\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google Gemini 帮助",
+   "link": "https://support.google.com/gemini/answer/14275762?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a683fd9af5",
+   "category": "tutorial",
+   "title": "教程：AI 编程助手使用边界",
+   "date": "2026-12-28",
+   "summary": "【AI工具】补全代码提速，但提交前必须自己看懂。",
+   "content": "补全代码提速，但提交前必须自己看懂。\n\n要点：\n• 小步生成\n• 跑测试验证\n• 别贴密钥进对话\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：GitHub 官方文档",
+   "link": "https://docs.github.com/zh/copilot/using-github-copilot",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-fd6d664ed8",
+   "category": "tutorial",
+   "title": "教程：辨别 AI 幻觉：查证三步",
+   "date": "2026-12-28",
+   "summary": "【AI工具】AI 会一本正经编造，重要信息交叉验证。",
+   "content": "AI 会一本正经编造，重要信息交叉验证。\n\n要点：\n• 查原始来源\n• 看日期\n• 多源对比\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google Gemini 帮助",
+   "link": "https://support.google.com/gemini/answer/13594961?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-d2014a886f",
+   "category": "tutorial",
+   "title": "教程：强密码与密码管理器",
+   "date": "2026-12-28",
+   "summary": "【网络安全】每个网站不同密码，管理器帮你记。",
+   "content": "每个网站不同密码，管理器帮你记。\n\n要点：\n• 长度优先\n• 开启双重验证\n• 别重复使用\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google 账号帮助",
+   "link": "https://support.google.com/accounts/answer/32040?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-7e89fcea2c",
+   "category": "tutorial",
+   "title": "教程：识别钓鱼链接与仿冒网站",
+   "date": "2026-12-28",
+   "summary": "【网络安全】看域名拼写，催促转账的都是红旗。",
+   "content": "看域名拼写，催促转账的都是红旗。\n\n要点：\n• 悬停看真实地址\n• 官方 App 内操作\n• 不点陌生附件\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Gmail 帮助",
+   "link": "https://support.google.com/mail/answer/8253?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-ed729969ce",
+   "category": "tutorial",
+   "title": "教程：双重验证 2FA 设置指南",
+   "date": "2026-12-28",
+   "summary": "【网络安全】密码泄露还有第二道门。",
+   "content": "密码泄露还有第二道门。\n\n要点：\n• 验证器 App 优先于短信\n• 保存备用码\n• 重要账号全开\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google 账号帮助",
+   "link": "https://support.google.com/accounts/answer/185839?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a4bd8dbdec",
+   "category": "tutorial",
+   "title": "教程：公共 WiFi 安全使用",
+   "date": "2026-12-28",
+   "summary": "【网络安全】咖啡馆 WiFi 别登银行，HTTPS 是底线。",
+   "content": "咖啡馆 WiFi 别登银行，HTTPS 是底线。\n\n要点：\n• 确认网络名防假热点\n• 关自动连接\n• 敏感操作用流量\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/security/what-is-https/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c4224a5303",
+   "category": "tutorial",
+   "title": "教程：手机权限管理：定位、相册、麦克风",
+   "date": "2026-12-28",
+   "summary": "【网络安全】App 要的权限和功能对不上就拒绝。",
+   "content": "App 要的权限和功能对不上就拒绝。\n\n要点：\n• 用时才允许\n• 定期审查\n• 关广告跟踪\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/9431959?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a986722221",
+   "category": "tutorial",
+   "title": "教程：数据备份 3-2-1 原则",
+   "date": "2026-12-28",
+   "summary": "【网络安全】三份副本、两种介质、一份异地。",
+   "content": "三份副本、两种介质、一份异地。\n\n要点：\n• 自动备份\n• 定期恢复演练\n• 重要文件加密\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：CISA",
+   "link": "https://www.cisa.gov/news-events/news/data-backup-options",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e2f0193e1e",
+   "category": "tutorial",
+   "title": "教程：WiFi 信号差？路由器摆放与信道",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】放屋子中央高处，避开微波炉和承重墙。",
+   "content": "放屋子中央高处，避开微波炉和承重墙。\n\n要点：\n• 5GHz 快但穿墙弱\n• 2.4GHz 覆盖远\n• 自动信道避干扰\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/%E4%BF%AE%E5%A4%8D-wi-fi-%E8%BF%9E%E6%8E%A5%E9%97%AE%E9%A2%98-9424a1f7-6a3b-65a6-4d79-7f07eee84d2c",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-bb96cd3215",
+   "category": "tutorial",
+   "title": "教程：改路由器默认密码与 WiFi 加密",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】默认密码人人皆知，WPA3 加密打开。",
+   "content": "默认密码人人皆知，WPA3 加密打开。\n\n要点：\n• 管理密码和 WiFi 密码分开\n• 关 WPS\n• 定期更新固件\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：CISA",
+   "link": "https://www.cisa.gov/news-events/news/home-network-security",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-3fb33df83b",
+   "category": "tutorial",
+   "title": "教程：Mesh 组网解决大户型死角",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】多节点无缝漫游，比信号放大器强。",
+   "content": "多节点无缝漫游，比信号放大器强。\n\n要点：\n• 节点别隔太远\n• 有线回程最稳\n• 统一 SSID\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Google Nest 帮助",
+   "link": "https://support.google.com/googlenest/answer/7180081?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-2373e4c16a",
+   "category": "tutorial",
+   "title": "教程：测速与延迟：带宽够不够用",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】下载速度和延迟是两回事，游戏看延迟。",
+   "content": "下载速度和延迟是两回事，游戏看延迟。\n\n要点：\n• 有线测速最准\n• 晚高峰对比\n• ping 网关排查内网\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/performance/what-is-latency/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-bf51e818d3",
+   "category": "tutorial",
+   "title": "教程：访客网络隔离智能家居",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】摄像头灯泡放访客网，攻破也进不了主网。",
+   "content": "摄像头灯泡放访客网，攻破也进不了主网。\n\n要点：\n• 访客网单独密码\n• 关局域网互访\n• IoT 设备及时更新\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：CISA",
+   "link": "https://www.cisa.gov/news-events/news/home-network-security",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-f2a1426dd6",
+   "category": "tutorial",
+   "title": "教程：宽带光猫与路由器分工",
+   "date": "2026-12-28",
+   "summary": "【路由器/WiFi】光猫负责入户，路由器负责分发，别重复拨号。",
+   "content": "光猫负责入户，路由器负责分发，别重复拨号。\n\n要点：\n• 桥接模式性能好\n• 改设置记运营商参数\n• 重启顺序先光猫\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Cloudflare 学习中心",
+   "link": "https://www.cloudflare.com/zh-cn/learning/network-layer/what-is-a-router/",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c0d3033b31",
+   "category": "tutorial",
+   "title": "教程：Windows 快捷键效率包",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】Win+D 桌面、Win+L 锁屏、Win+V 剪贴板历史。",
+   "content": "Win+D 桌面、Win+L 锁屏、Win+V 剪贴板历史。\n\n要点：\n• Win+Shift+S 截图\n• Alt+Tab 切窗\n• Win+E 资源管理器\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/windows-%E7%9A%84%E9%94%AE%E7%9B%98%E5%BF%AB%E6%8D%B7%E6%96%B9%E5%BC%8F-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-9615418589",
+   "category": "tutorial",
+   "title": "教程：任务管理器排查卡顿",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】CPU 内存磁盘谁占满，一眼定位。",
+   "content": "CPU 内存磁盘谁占满，一眼定位。\n\n要点：\n• 按占用排序\n• 启动项禁用臃肿软件\n• 别乱结束系统进程\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/%E5%9C%A8-windows-%E4%B8%AD%E6%89%93%E5%BC%80%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86%E5%99%A8-43eb0e5d-48d7-41d2-1924-b35dd2a6b698",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-ca3c4c023a",
+   "category": "tutorial",
+   "title": "教程：磁盘清理与存储感知",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】临时文件、回收站、旧更新都能清。",
+   "content": "临时文件、回收站、旧更新都能清。\n\n要点：\n• 设置-存储开感知\n• 大文件排序\n• 卸载不用软件\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/%E9%87%8A%E6%94%BE-windows-%E4%B8%AD%E7%9A%84%E7%A3%81%E7%9B%98%E7%A9%BA%E9%97%B4-85529ccb-c365-490d-b548-831022bc9b32",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a4e5e8f67a",
+   "category": "tutorial",
+   "title": "教程：文件资源管理器搜索技巧",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】按类型日期大小筛文件，找东西快十倍。",
+   "content": "按类型日期大小筛文件，找东西快十倍。\n\n要点：\n• kind:picture 按类型\n• datemodified 按日期\n• 引号精确匹配\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/%E5%9C%A8-windows-%E4%B8%AD%E6%90%9C%E7%B4%A2%E6%96%87%E4%BB%B6-b8a0a5a3-51c8-4c46-9776-1a45e6c98a83",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-af8eb8d95d",
+   "category": "tutorial",
+   "title": "教程：Windows 更新与驱动管理",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】系统补丁及时打，驱动优先官网版。",
+   "content": "系统补丁及时打，驱动优先官网版。\n\n要点：\n• 可选更新看驱动\n• 更新前存档\n• 别用第三方驱动管家\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/windows-%E6%9B%B4%E6%96%B0-f3ab7a4a-7b24-4f1e-9c5f-1b0c8b8b0b0b",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-8b14252222",
+   "category": "tutorial",
+   "title": "教程：多桌面与分屏办公",
+   "date": "2026-12-28",
+   "summary": "【Windows技巧】工作娱乐分桌面，Win+方向键分屏。",
+   "content": "工作娱乐分桌面，Win+方向键分屏。\n\n要点：\n• Win+Tab 看桌面\n• 拖窗口到边缘贴靠\n• 四分屏布局\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：微软支持",
+   "link": "https://support.microsoft.com/zh-cn/windows/%E5%9C%A8-windows-%E4%B8%AD%E9%85%8D%E7%BD%AE%E5%A4%9A%E4%B8%AA%E6%A1%8C%E9%9D%A2-cb2a09f7-5a26-4a3a-8e0a-6e2b2b0b0b0b",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-64c26e7b48",
+   "category": "tutorial",
+   "title": "教程：安卓省电：后台限制与电池优化",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】耗电大户多半在后台偷跑。",
+   "content": "耗电大户多半在后台偷跑。\n\n要点：\n• 看电池用量排行\n• 限制不常用 App\n• 关高刷省电模式\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/7664692?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c0ec7db2ab",
+   "category": "tutorial",
+   "title": "教程：安卓存储清理：缓存与大文件",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】微信等 App 缓存能占几十 GB。",
+   "content": "微信等 App 缓存能占几十 GB。\n\n要点：\n• 设置-存储看占用\n• 清缓存不清数据\n• 照片上云后删本地\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/7431795?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-2a5e1407ff",
+   "category": "tutorial",
+   "title": "教程：安卓通知管理：别让 App 轰炸你",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】长按通知直接关，重要应用设优先。",
+   "content": "长按通知直接关，重要应用设优先。\n\n要点：\n• 分类通知开关\n• 勿扰定时\n• 锁屏隐藏内容\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/9079661?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e4f395b805",
+   "category": "tutorial",
+   "title": "教程：安卓换机数据迁移",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】新机开机向导传应用照片最省事。",
+   "content": "新机开机向导传应用照片最省事。\n\n要点：\n• 同 WiFi 传输\n• 聊天记录单独备份\n• 双重验证迁移\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/7129712?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-a72c84a7b0",
+   "category": "tutorial",
+   "title": "教程：安卓无障碍与大字体设置",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】字体放大、朗读屏幕，给长辈设置好。",
+   "content": "字体放大、朗读屏幕，给长辈设置好。\n\n要点：\n• 显示大小调节\n• 放大手势\n• 语音输入\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 无障碍帮助",
+   "link": "https://support.google.com/accessibility/android/answer/6006564?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-2d71942ba1",
+   "category": "tutorial",
+   "title": "教程：安卓应用权限与未知来源安装",
+   "date": "2026-12-28",
+   "summary": "【安卓技巧】只从官方商店装应用，侧载风险高。",
+   "content": "只从官方商店装应用，侧载风险高。\n\n要点：\n• 关未知来源\n• 看权限清单\n• 定期删不用 App\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Android 帮助",
+   "link": "https://support.google.com/android/answer/9457058?hl=zh-Hans",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-4112419caf",
+   "category": "tutorial",
+   "title": "教程：Steam 家庭共享与库管理",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】家庭组共享游戏库，各自存档成就。",
+   "content": "家庭组共享游戏库，各自存档成就。\n\n要点：\n• 家庭组邀请\n• 儿童账户管控\n• 共享不含免费游戏\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/57A7-503C-991F-E9A8",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-cef6f0267f",
+   "category": "tutorial",
+   "title": "教程：Steam 云存档与本地备份",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】换电脑存档自动同步，重要存档再手动备一份。",
+   "content": "换电脑存档自动同步，重要存档再手动备一份。\n\n要点：\n• 游戏属性看云状态\n• 备份 userdata\n• 冲突选新版本\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/68D2-35AB-09A9-7678",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-fd45656370",
+   "category": "tutorial",
+   "title": "教程：Steam 退款规则与申请",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】14 天内游玩不足 2 小时可退。",
+   "content": "14 天内游玩不足 2 小时可退。\n\n要点：\n• 客服页面申请\n• DLC 同规则\n• 原路退款\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/5FDE-BA65-ACCE-A411",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-c67947bd93",
+   "category": "tutorial",
+   "title": "教程：Steam 愿望单与打折提醒",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】想买先加愿望单，降价自动邮件通知。",
+   "content": "想买先加愿望单，降价自动邮件通知。\n\n要点：\n• 节日特卖蹲史低\n• 捆绑包补齐更便宜\n• 别冲动首发\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/7C83-EDB7-8F6F-5F5F",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-cd4e8d3f13",
+   "category": "tutorial",
+   "title": "教程：Steam 控制器与大屏幕模式",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】手柄映射键盘鼠标，老游戏也能玩。",
+   "content": "手柄映射键盘鼠标，老游戏也能玩。\n\n要点：\n• Steam 输入设置\n• 社区布局\n• 陀螺仪辅助瞄准\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/4E12-8C5F-9F3F-5F5F",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-e9d4c68ea8",
+   "category": "tutorial",
+   "title": "教程：Steam 下载慢优化：换节点清缓存",
+   "date": "2026-12-28",
+   "summary": "【Steam技巧】下载区选近的城市，限速设置检查。",
+   "content": "下载区选近的城市，限速设置检查。\n\n要点：\n• 设置-下载换区\n• 清下载缓存\n• 固态硬盘解压快\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：Steam 客服",
+   "link": "https://help.steampowered.com/zh-cn/faqs/view/6E12-8C5F-9F3F-5F5F",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-50a3097c96",
+   "category": "tutorial",
+   "title": "教程：云服务器入门：选配置与装系统",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】1核2G 够练手，按量付费先试水。",
+   "content": "1核2G 够练手，按量付费先试水。\n\n要点：\n• 选离用户近的地域\n• 镜像选 LTS\n• 安全组只开必要端口\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/213",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-d680cd4caf",
+   "category": "tutorial",
+   "title": "教程：对象存储存图片文件",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】图片附件放对象存储，服务器只管程序。",
+   "content": "图片附件放对象存储，服务器只管程序。\n\n要点：\n• 桶权限分公开私有\n• CDN 加速\n• 防盗链设置\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/436",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-8eafb7524b",
+   "category": "tutorial",
+   "title": "教程：云数据库与自建数据库区别",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】云数据库自动备份高可用，省运维。",
+   "content": "云数据库自动备份高可用，省运维。\n\n要点：\n• 自动备份开启\n• 白名单限 IP\n• 监控慢查询\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/236",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-16084e0645",
+   "category": "tutorial",
+   "title": "教程：Serverless 云函数入门",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】不用管服务器，按调用次数付费。",
+   "content": "不用管服务器，按调用次数付费。\n\n要点：\n• 适合接口和定时任务\n• 冷启动延迟\n• 日志排查\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/583",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-37edc6c70c",
+   "category": "tutorial",
+   "title": "教程：云服务费用控制：预算告警",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】设预算提醒，避免月底账单惊吓。",
+   "content": "设预算提醒，避免月底账单惊吓。\n\n要点：\n• 按量资源及时释放\n• 闲置快照清理\n• 告警阈值分级\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/555",
+   "linkText": "查看教程"
+  },
+  {
+   "id": "tut-6d9635c4e8",
+   "category": "tutorial",
+   "title": "教程：备案与合规常识（大陆服务器）",
+   "date": "2026-12-28",
+   "summary": "【云服务入门】大陆服务器建站要备案，周期预留两三周。",
+   "content": "大陆服务器建站要备案，周期预留两三周。\n\n要点：\n• 资料真实\n• 域名实名一致\n• 境外服务器免备案但延迟高\n\n详细步骤见下方教程链接，动手练一遍比只看记得牢。\n\n来源：腾讯云文档",
+   "link": "https://cloud.tencent.com/document/product/243",
+   "linkText": "查看教程"
   }
  ],
  "updated": "2026-12-28"
