@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 20:44",
+ "updatedAt": "2026-12-28 08:22",
  "deals": [
   {
    "id": 198,
@@ -779,27 +779,6 @@
    "sourceName": "puremail.ai"
   },
   {
-   "id": 180,
-   "product": "UNBEATABLE",
-   "title": "Epic 免费游戏 UNBEATABLE，12 月 27 日 16:00 GMT 前入库",
-   "benefit": "Epic Games Store 限时免费领取 UNBEATABLE 并永久入库，原价 $27.99",
-   "category": "free_game",
-   "grade": "A",
-   "originalPrice": "$27.99",
-   "conditions": "登录 Epic 商店网页或启动器打开游戏页点 Get 领取",
-   "claimUrl": "https://freegamesmail.com/free-games",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2026-12-27T16:00:00.000Z",
-   "firstSeenAt": "2026-12-27T00:04:04.169Z",
-   "sourceName": "freegamesmail.com"
-  },
-  {
    "id": 181,
    "product": "Memoria",
    "title": "GOG 免费游戏 Memoria，12 月 28 日 14:00 GMT 前入库",
@@ -987,27 +966,6 @@
    "expiresAt": null,
    "firstSeenAt": "2026-12-27T00:04:04.169Z",
    "sourceName": "cfcshop.com"
-  },
-  {
-   "id": 191,
-   "product": "王者荣耀",
-   "title": "国际服张良罗小黑联动皮肤 12 月 26-27 日登录免费领",
-   "benefit": "张良×罗小黑战记联动皮肤登录免费领；同日还有至少 1500 限时点券、10 次点券抽奖与烟花礼盒",
-   "category": "free_game",
-   "grade": "A",
-   "originalPrice": null,
-   "conditions": "12 月 26 或 27 日登录国际服打开联动活动领取，限时点券会过期勿囤",
-   "claimUrl": "https://maxcrit.com/news/honor-of-kings-super-spark-day-free-liang-legend-of-hei-skins",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": "国际服",
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2026-12-27T15:59:00.000Z",
-   "firstSeenAt": "2026-12-27T00:04:04.169Z",
-   "sourceName": "MaxCrit"
   },
   {
    "id": 192,
@@ -1743,27 +1701,6 @@
    "expiresAt": "2027-01-31T21:59:00.000Z",
    "firstSeenAt": "2026-12-26T17:49:05.552Z",
    "sourceName": "GameDailys"
-  },
-  {
-   "id": 150,
-   "product": "王者荣耀",
-   "title": "国际服张良×罗小黑无限皮肤登录免费领，12月27日截止",
-   "benefit": "张良罗小黑战记联动皮肤「无限」免费获得，12月26日上线，限时登录活动收集代币兑换",
-   "category": "free_game",
-   "grade": "A",
-   "originalPrice": null,
-   "conditions": "活动时间12月23日至27日，登录国际服收集活动代币兑换皮肤，今日最后一天",
-   "claimUrl": "https://cfcshop.com/zh-CN/blog/honor-of-kings-international-the-legend-of-luo-xiaohei-collaboration-guide-how-to-get-3-free-skins-for-baili-xuance-zhang-liang-and-nezha",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": "国际服",
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2026-12-27T15:59:00.000Z",
-   "firstSeenAt": "2026-12-26T17:49:05.552Z",
-   "sourceName": "CFCShop"
   },
   {
    "id": 151,
@@ -3509,27 +3446,6 @@
    "sourceName": "小黑盒/Steam"
   },
   {
-   "id": 1,
-   "product": "UNBEATABLE",
-   "title": "Epic 完整版限时免费永久入库",
-   "benefit": "完整游戏限时免费领取，永久保留（付费DLC不含）",
-   "category": "free_game",
-   "grade": "A",
-   "originalPrice": "¥98（中国区）",
-   "conditions": "免费Epic账号在商店免费游戏区搜索UNBEATABLE领取，0元下单；直达链接未核实，勿点第三方链接",
-   "claimUrl": "https://store.epicgames.com/",
-   "requiresCard": "no",
-   "requiresRealname": "no",
-   "autoRenew": "no",
-   "regionLimit": "未核实",
-   "newUserOnly": "no",
-   "verified": true,
-   "permanent": false,
-   "expiresAt": "2026-12-27T16:00:00.000Z",
-   "firstSeenAt": "2026-12-26T17:33:47.804Z",
-   "sourceName": "Epic Games Store"
-  },
-  {
    "id": 2,
    "product": "Memoria",
    "title": "GOG 完整版限时免费永久入库",
@@ -4284,27 +4200,6 @@
    "expiresAt": "2026-12-31T15:59:00.000Z",
    "firstSeenAt": "2026-12-26T17:33:47.804Z",
    "sourceName": "App Store"
-  },
-  {
-   "id": 38,
-   "product": "WonderFox圣诞赠送",
-   "title": "5款Windows软件各1年授权",
-   "benefit": "视频转换、数据恢复等软件1年正版授权",
-   "category": "software_license",
-   "grade": "B",
-   "originalPrice": "$29.95-89.95",
-   "conditions": "需提交邮箱接收授权码；第一轮12月27日截止（时刻未核实）；2027年1月4日前激活",
-   "claimUrl": "https://www.videoconverterfactory.com/christmas/?sb",
-   "requiresCard": "no",
-   "requiresRealname": "no",
-   "autoRenew": "no",
-   "regionLimit": "未核实",
-   "newUserOnly": "no",
-   "verified": true,
-   "permanent": false,
-   "expiresAt": "2026-12-27T15:59:00.000Z",
-   "firstSeenAt": "2026-12-26T17:33:47.804Z",
-   "sourceName": "WonderFox"
   },
   {
    "id": 39,
