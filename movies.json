@@ -5,9 +5,36 @@
    "releaseDate": "2026-12-16",
    "genre": "动作 / 科幻",
    "region": "美国",
-   "summary": "罗素兄弟回归执导，小罗伯特·唐尼饰演反派毁灭博士，复仇者联盟、神奇四侠与X战警集结应对多元宇宙危机。内地12月16日领先北美两天上映，预售破3亿元，口碑两极分化。",
-   "sourceName": "凤凰网科技（IT之家）",
-   "sourceUrl": "https://tech.ifeng.com/c/8yt1YEQORUW"
+   "summary": "罗素兄弟回归执导，小罗伯特·唐尼饰演反派毁灭博士，复仇者联盟、神奇四侠与X战警集结应对多元宇宙危机。内地12月16日领先北美两天上映，12月27日上映12天内地票房突破10亿元，口碑两极分化。",
+   "sourceName": "IT熊科技",
+   "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1645717.html"
+  },
+  {
+   "title": "我叫白小飞·黑小飞觉醒",
+   "releaseDate": "2026-12-28",
+   "genre": "动画 / 动作",
+   "region": "中国大陆（网络首播）",
+   "summary": "腾讯动漫出品，改编自漫画《尸兄》，为《我叫白小飞》系列特别篇动画电影，讲述黑小飞挣脱桎梏开启觉醒之战，与白小飞一同向希望出发。12月28日在腾讯视频与极光电视全网首播，不进入院线档期。",
+   "sourceName": "电影界（腾讯动漫）",
+   "sourceUrl": "https://www.dianyingjie.com.cn/2026/1227/418719.shtml"
+  },
+  {
+   "genre": "演唱会电影",
+   "region": "中国大陆",
+   "releaseDate": "2026-12-31",
+   "sourceName": "中国电影报（闪电新闻转载）",
+   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
+   "summary": "把横跨三大洲、23座城市、162场演出的五月天巡演搬上大银幕，主演名单里还有特别的名字——「你」。",
+   "title": "五月天5525大电影：昨日重现"
+  },
+  {
+   "title": "愤怒的小鸟3",
+   "releaseDate": "2026-12-31",
+   "genre": "动画 / 喜剧",
+   "region": "美国 / 芬兰",
+   "summary": "系列十周年纪念作，胖红升级当爸，带娃日常之外开启全新冒险，合家欢跨年首选。",
+   "sourceName": "澎湃新闻",
+   "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311"
   },
   {
    "genre": "喜剧 / 剧情",
@@ -22,28 +49,10 @@
    "genre": "动画 / 动作",
    "region": "中国大陆",
    "releaseDate": "2026-12-31",
-   "sourceName": "中国电影报（闪电新闻转载）",
-   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
-   "summary": "追光动画「水浒」系列首部作品，改编自《水浒传》林教头风雪山神庙章节，以宋韵江湖、市井烟火重述林冲忍无可忍的命运转折。",
+   "sourceName": "国际文娱在线",
+   "sourceUrl": "https://www.crient.cn/?list_2/8450.html",
+   "summary": "追光动画「水浒」系列首部作品，改编自《水浒传》林教头风雪山神庙章节，以宋韵江湖、市井烟火重述林冲忍无可忍的命运转折。12月26日北京首映口碑升温，12月28日至30日全国限时点映，12月31日全国上映，IMAX制式2027年1月1日登陆。",
    "title": "林冲：风雪山神庙"
-  },
-  {
-   "genre": "爱情 / 青春",
-   "region": "中国大陆",
-   "releaseDate": "2026-12-31",
-   "sourceName": "中国电影报（闪电新闻转载）",
-   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
-   "summary": "陈飞宇、王影璐主演，改编自纵虎嗅花同名小说，由《一闪一闪亮星星》制作团队参与打造，讲暗恋与多年后回望青春，设有跨年特别场次。",
-   "title": "见春天"
-  },
-  {
-   "genre": "演唱会电影",
-   "region": "中国大陆",
-   "releaseDate": "2026-12-31",
-   "sourceName": "中国电影报（闪电新闻转载）",
-   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
-   "summary": "把横跨三大洲、23座城市、162场演出的五月天巡演搬上大银幕，主演名单里还有特别的名字——「你」。",
-   "title": "五月天5525大电影：昨日重现"
   },
   {
    "title": "沙丘3",
@@ -64,13 +73,13 @@
    "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311"
   },
   {
-   "title": "愤怒的小鸟3",
+   "genre": "爱情 / 青春",
+   "region": "中国大陆",
    "releaseDate": "2026-12-31",
-   "genre": "动画 / 喜剧",
-   "region": "美国 / 芬兰",
-   "summary": "系列十周年纪念作，胖红升级当爸，带娃日常之外开启全新冒险，合家欢跨年首选。",
-   "sourceName": "澎湃新闻",
-   "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311"
+   "sourceName": "中国电影报（闪电新闻转载）",
+   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
+   "summary": "陈飞宇、王影璐主演，改编自纵虎嗅花同名小说，由《一闪一闪亮星星》制作团队参与打造，讲暗恋与多年后回望青春，设有跨年特别场次。",
+   "title": "见春天"
   },
   {
    "genre": "悬疑 / 智斗",
@@ -91,13 +100,13 @@
    "sourceUrl": "https://www.hongxingwenyu.com/top/22710.html"
   },
   {
-   "genre": "剧情 / 家庭",
-   "region": "中国大陆",
+   "title": "匿名玩家",
    "releaseDate": "2027-01-08",
-   "sourceName": "新京报（新浪转载）",
-   "sourceUrl": "https://finance.sina.cn/2026-12-22/detail-inkeyxxp7230595.d.html?vt=4&pos=108",
-   "summary": "陈可辛执导，周迅、王骁、田壮壮、林晓杰领衔主演，文淇特别出演。王牌主持人沈佳突遭记忆流失变故，一家人被迫直面深藏矛盾、重新靠近；曾亮相多伦多国际电影节与金鸡百花电影节。",
-   "title": "明天，会更好"
+   "genre": "动画 / 科幻",
+   "region": "中国大陆",
+   "summary": "王巍编剧执导的东方机甲科幻动画，广州本土团队历时五年多创作，将中式古风机甲与东方哲思融入人类与硅基文明对抗的故事，探讨AI时代力量、责任与生命价值，12月15日官宣定档。",
+   "sourceName": "搜狐网",
+   "sourceUrl": "https://www.sohu.com/a/1115773095_119778"
   },
   {
    "title": "天使的守望",
@@ -109,22 +118,13 @@
    "sourceUrl": "http://ent.ynet.com/2026/12/25/4074619t1254.html"
   },
   {
-   "title": "匿名玩家",
-   "releaseDate": "2027-01-08",
-   "genre": "动画 / 科幻",
+   "genre": "剧情 / 家庭",
    "region": "中国大陆",
-   "summary": "王巍编剧执导的东方机甲科幻动画，广州本土团队历时五年多创作，将中式古风机甲与东方哲思融入人类与硅基文明对抗的故事，探讨AI时代力量、责任与生命价值，12月15日官宣定档。",
-   "sourceName": "搜狐网",
-   "sourceUrl": "https://www.sohu.com/a/1115773095_119778"
-  },
-  {
-   "genre": "体育 / 剧情",
-   "region": "中国香港 / 中国大陆",
-   "releaseDate": "2027-01-09",
-   "sourceName": "360娱乐",
-   "sourceUrl": "https://yule.360.com/detail/5365509",
-   "summary": "香港足球题材电影，许必贤、林树健执导，林耀声、林嘉宏、袁富华主演。港超金狮队连败陷降级危机，退役多年的吴志伟临危出任代理主教练，与存有旧怨的弟弟同队迎战保级战。",
-   "title": "绿茵追梦者"
+   "releaseDate": "2027-01-08",
+   "sourceName": "新京报（新浪转载）",
+   "sourceUrl": "https://finance.sina.cn/2026-12-22/detail-inkeyxxp7230595.d.html?vt=4&pos=108",
+   "summary": "陈可辛执导，周迅、王骁、田壮壮、林晓杰领衔主演，文淇特别出演。王牌主持人沈佳突遭记忆流失变故，一家人被迫直面深藏矛盾、重新靠近；曾亮相多伦多国际电影节与金鸡百花电影节。",
+   "title": "明天，会更好"
   },
   {
    "title": "勇敢者游戏3：失控世界",
@@ -136,6 +136,15 @@
    "sourceUrl": "https://m.maoyan.com/asgard/news/20457207"
   },
   {
+   "genre": "体育 / 剧情",
+   "region": "中国香港 / 中国大陆",
+   "releaseDate": "2027-01-09",
+   "sourceName": "360娱乐",
+   "sourceUrl": "https://yule.360.com/detail/5365509",
+   "summary": "香港足球题材电影，许必贤、林树健执导，林耀声、林嘉宏、袁富华主演。港超金狮队连败陷降级危机，退役多年的吴志伟临危出任代理主教练，与存有旧怨的弟弟同队迎战保级战。",
+   "title": "绿茵追梦者"
+  },
+  {
    "title": "暮光之城全系列（五部连映）",
    "releaseDate": "2027-01-13",
    "genre": "奇幻 / 爱情",
@@ -145,6 +154,15 @@
    "sourceUrl": "https://www.ithome.com/1/044/318.htm"
   },
   {
+   "title": "Children of Blood and Bone（血骨之子）",
+   "releaseDate": "2027-01-15",
+   "genre": "奇幻 / 冒险",
+   "region": "美国（北美上映）",
+   "summary": "吉娜·普林斯-拜斯伍德执导，改编自托米·阿德耶米畅销小说《奥里莎遗产》首部，图索·姆贝杜领衔，维奥拉·戴维斯、伊德里斯·艾尔巴、辛西娅·埃里沃参演，讲泽莉为恢复被王权压制的魔法而战。12月8日已在拉各斯首映，北美1月15日院线及IMAX上映，内地档期待定。",
+   "sourceName": "Hypebeast",
+   "sourceUrl": "https://hypebeast.com/2026/11/the-battle-for-orisha-begins-in-the-new-children-of-blood-and-bone-trailer"
+  },
+  {
    "genre": "动画 / 武侠",
    "region": "中国大陆",
    "releaseDate": "2027-01-15",
@@ -152,6 +170,15 @@
    "sourceUrl": "https://m.ahradio.com.cn/yulenews/667260.html",
    "summary": "动画电影，12月8日官宣定档。北离六皇子萧楚河化名萧瑟隐居客栈，与雷无桀、无心、唐莲、司空千落等少年踏上重回天启之路。",
    "title": "少年歌行"
+  },
+  {
+   "title": "肆条",
+   "releaseDate": "2027-01-15",
+   "genre": "剧情",
+   "region": "中国大陆",
+   "summary": "洪云执导，张戈、张登平、刘维之等主演，定档1月15日全国上映。",
+   "sourceName": "2027年中国大陆电影作品列表",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027"
   },
   {
    "genre": "动作 / 惊悚",
@@ -168,15 +195,6 @@
    "genre": "恐怖 / 悬疑",
    "region": "中国大陆",
    "summary": "张博伟、米佳执导，曹苏苏、白洪标、于天泽主演，正式定档1月15日。",
-   "sourceName": "2027年中国大陆电影作品列表",
-   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027"
-  },
-  {
-   "title": "肆条",
-   "releaseDate": "2027-01-15",
-   "genre": "剧情",
-   "region": "中国大陆",
-   "summary": "洪云执导，张戈、张登平、刘维之等主演，定档1月15日全国上映。",
    "sourceName": "2027年中国大陆电影作品列表",
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027"
   },
@@ -208,15 +226,6 @@
    "sourceUrl": "https://cinemixtape.com/movies-coming-in-2027/"
   },
   {
-   "genre": "科幻",
-   "region": "中国大陆",
-   "releaseDate": "2027-02-06",
-   "sourceName": "新浪新闻",
-   "sourceUrl": "https://www.sina.cn/news/detail/5377117120626846.html",
-   "summary": "郭帆执导，刘慈欣、王红卫监制，吴京、刘德华、李雪健、屈楚萧、赵今麦回归，沈腾、杨紫琼加盟。聚焦太阳氦闪危机，上下两部连拍，上部定档大年初一，下部档期待定；12月9日已发布正片片段「蚂蚁」。",
-   "title": "流浪地球3（上）"
-  },
-  {
    "genre": "喜剧",
    "region": "中国大陆",
    "releaseDate": "2027-02-06",
@@ -224,6 +233,15 @@
    "sourceUrl": "https://www.bjnews.com.cn/detail-1797479162129248.html",
    "summary": "大鹏监制并领衔主演，李阔、单丹丹执导，高叶、魏翔、李治廷主演。离婚律师张一背地里兼职结婚司仪，一边拆散一边撮合，12月17日官宣定档春节档。",
    "title": "人逢喜事"
+  },
+  {
+   "genre": "科幻",
+   "region": "中国大陆",
+   "releaseDate": "2027-02-06",
+   "sourceName": "新浪新闻",
+   "sourceUrl": "https://www.sina.cn/news/detail/5377117120626846.html",
+   "summary": "郭帆执导，刘慈欣、王红卫监制，吴京、刘德华、李雪健、屈楚萧、赵今麦回归，沈腾、杨紫琼加盟。聚焦太阳氦闪危机，上下两部连拍，上部定档大年初一，下部档期待定；12月9日已发布正片片段「蚂蚁」。",
+   "title": "流浪地球3（上）"
   },
   {
    "genre": "动画 / 家庭",
