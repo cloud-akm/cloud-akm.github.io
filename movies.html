@@ -20,7 +20,9 @@ a.mod:hover{transform:translateY(-3px)}
 .tag{display:inline-block;background:#f3ede2;border-radius:6px;padding:3px 9px;font-size:12px;color:#665c4d;margin:0 6px 6px 0}
 button{border:1px solid #ddd3c4;background:#fff;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;color:#b3392e;font-weight:700}
 .empty{text-align:center;color:#8a7a63;padding:48px 0;line-height:1.9}
-.poster{height:150px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:44px;margin-bottom:12px}
+.poster{height:220px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:44px;margin-bottom:12px;overflow:hidden}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:640px){.poster{height:260px}}
 .src{font-size:13px}.src a{color:#b3392e}
 footer{text-align:center;color:#8a7a63;font-size:13px;padding:28px 16px 40px;line-height:1.8}
 @media(max-width:640px){.grid{grid-template-columns:1fr}header h1{font-size:26px}}
@@ -47,7 +49,7 @@ fetch('movies.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json(
  document.getElementById('stamp').textContent=d.updatedAt?('资讯更新时间：'+d.updatedAt):'';
  if(!items.length){document.getElementById('list').innerHTML='<div class="empty">暂时没有电影资讯，敬请期待。</div>';return}
  document.getElementById('list').innerHTML='<div class="grid">'+items.map((m,i)=>`
-  <article class="card"><div class="poster" style="background:${grads[i%grads.length]}">🎬</div>
+  <article class="card"><div class="poster" style="background:${grads[i%grads.length]}">${m.poster?'<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'海报" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'🎬'}</div>
   <h2 class="t">${esc(m.title)}</h2>
   <div class="date">${m.releaseDate?'上映：'+esc(m.releaseDate):''}${m.genre?' · '+esc(m.genre):''}${m.region?' · '+esc(m.region):''}</div>
   <div class="sum" style="margin-top:8px">${esc(m.summary)}</div>
