@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "x6d-honor-qqmusic-greendiamond",
+      "category": "activity",
+      "title": "王者荣耀登录游戏领7天绿钻",
+      "date": "2026-12-29",
+      "summary": "按活动页跳转QQ音乐听歌后登录王者荣耀，返回活动页可领7天绿钻，以官方页面为准。",
+      "content": "王者荣耀与QQ音乐联动活动：从活动页跳转到QQ音乐App，点听歌后再登录游戏，返回活动页面即可领取7天绿钻。\n\n领取资格、到账方式和活动期限以官方活动页面显示为准，入口失效时不要相信站外代领链接。\n\n来源：小刀娱乐网",
+      "link": "https://www.x6d.com/i-wz-33409.html",
+      "linkText": "查看原文"
+    },
+    {
+      "id": "x6d-telecom-points-phonebill",
+      "category": "activity",
+      "title": "电信积分兑换实物抽20元话费",
+      "date": "2026-12-29",
+      "summary": "电信App首页“积分兑”先用积分兑换任意实物，兑换后得抽奖次数，有机会抽20元话费，以官方页面为准。",
+      "content": "中国电信积分活动：在电信App首页进入“积分兑”，先使用积分兑换任意实物，兑换完成后可获得抽奖次数，有机会抽到20元话费。\n\n兑换前先确认实物是否用得上、积分是否划算，奖品和规则以官方页面显示为准。\n\n来源：小刀娱乐网",
+      "link": "https://www.x6d.com/i-wz-33408.html",
+      "linkText": "查看原文"
+    },
+    {
+      "id": "x6d-jd-newyear-redpacket",
+      "category": "activity",
+      "title": "京东跨年冲关抽30元购物红包",
+      "date": "2026-12-29",
+      "summary": "京东搜索“跨年冲关888”，首次进入弹随机红包，玩游戏有机会抽最高30元红包，以官方页面为准。",
+      "content": "京东跨年冲关活动：在京东搜索“跨年冲关888”，首次进入活动页会弹出随机红包，继续玩冲关游戏有机会抽到最高30元购物红包。\n\n红包金额、使用门槛和有效期以官方活动页面显示为准。\n\n来源：小刀娱乐网",
+      "link": "https://www.x6d.com/i-wz-33405.html",
+      "linkText": "查看原文"
+    },
+    {
       "id": "x6d-tencent-map-taxi-10",
       "category": "activity",
       "title": "腾讯地图领10元无门槛打车券，有效期7天",
@@ -1621,5 +1651,5 @@
       "linkText": "查看教程"
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
