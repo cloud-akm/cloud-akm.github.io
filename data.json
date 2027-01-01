@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 12:20",
+ "updatedAt": "2027-01-01 14:21",
  "deals": [
   {
    "id": 453,
@@ -20,7 +20,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2027-01-01T03:59:08.470Z",
-   "sourceName": "羊毛线报局对照官方核验（2026-12-30）"
+   "sourceName": "线报局对照官方核验（2026-12-30）"
   },
   {
    "id": 454,
@@ -125,7 +125,7 @@
    "permanent": false,
    "expiresAt": "2027-01-06T00:00:00.000Z",
    "firstSeenAt": "2027-01-01T03:59:08.470Z",
-   "sourceName": "AI薅羊毛日报引官方原文"
+   "sourceName": "AI福利日报引官方原文"
   },
   {
    "id": 459,
@@ -398,7 +398,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-31T03:58:56.213Z",
-   "sourceName": "羊毛线报局对照官方核验"
+   "sourceName": "线报局对照官方核验"
   },
   {
    "id": 433,
@@ -440,7 +440,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-31T00:01:44.143Z",
-   "sourceName": "羊毛线报局核验（2026-12-18）"
+   "sourceName": "线报局核验（2026-12-18）"
   },
   {
    "id": 435,
@@ -1007,7 +1007,7 @@
    "permanent": false,
    "expiresAt": "2027-01-31T15:59:00.000Z",
    "firstSeenAt": "2026-12-29T04:00:04.015Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 368,
@@ -1154,7 +1154,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-29T04:00:04.015Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 376,
@@ -3233,7 +3233,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-28T04:00:38.571Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 244,
@@ -4472,7 +4472,7 @@
    "permanent": false,
    "expiresAt": "2027-01-31T15:59:00.000Z",
    "firstSeenAt": "2026-12-27T00:04:04.169Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 161,
@@ -6299,7 +6299,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-26T17:43:32.303Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 60,
@@ -6320,7 +6320,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-26T17:43:32.303Z",
-   "sourceName": "AI薅羊毛实测"
+   "sourceName": "AI福利实测"
   },
   {
    "id": 61,
