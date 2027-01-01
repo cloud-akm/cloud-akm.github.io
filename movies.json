@@ -1,16 +1,6 @@
 {
  "movies": [
   {
-   "title": "复仇者联盟5：毁灭之日",
-   "releaseDate": "2026-12-16",
-   "genre": "动作 / 科幻",
-   "region": "美国",
-   "summary": "罗素兄弟回归执导，小罗伯特·唐尼饰演反派毁灭博士，复仇者联盟、神奇四侠与X战警集结应对多元宇宙危机。内地12月16日领先北美两天上映，12月27日上映12天内地票房突破10亿元，口碑两极分化。",
-   "sourceName": "IT熊科技",
-   "sourceUrl": "https://m.itbear.com.cn/html/2026-12/1645717.html",
-   "poster": "https://image.tmdb.org/t/p/w500/gwAUKYpKyKc2Hnw8GBSDBqCz9BY.jpg"
-  },
-  {
    "title": "我叫白小飞·黑小飞觉醒",
    "releaseDate": "2026-12-28",
    "genre": "动画 / 动作",
@@ -24,11 +14,20 @@
    "genre": "演唱会电影",
    "region": "中国大陆",
    "releaseDate": "2026-12-31",
-   "sourceName": "中国电影报（闪电新闻转载）",
-   "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
-   "summary": "把横跨三大洲、23座城市、162场演出的五月天巡演搬上大银幕，主演名单里还有特别的名字——「你」。",
+   "sourceName": "大众新闻",
+   "sourceUrl": "https://m.dzplus.dzng.com/share/general/0/NEWS3928355IHZGOZAWQCMGW",
+   "summary": "把横跨三大洲、23座城市、162场演出的五月天巡演搬上大银幕，主演名单里还有特别的名字——「你」。据网络平台数据，截至12月30日12时跨年夜预售已突破7388万元，本片首日预售超2117万元暂列跨年档榜首，推出IMAX、CINITY、中国巨幕、杜比影院、SCREENX、4DX等多种版本。 据灯塔专业版数据（IT之家12月31日报道），截至12月31日18时38分本片累计票房约4258万元，暂列元旦档新片第二。",
    "title": "五月天5525大电影：昨日重现",
    "poster": "https://image11.m1905.cn/uploadfile/2026/1211/20261211015427793108.jpg"
+  },
+  {
+   "title": "半夜别进封门村",
+   "releaseDate": "2026-12-31",
+   "genre": "恐怖 / 惊悚",
+   "region": "中国大陆",
+   "summary": "摩撒利执导，金士城、陈圆、刘历、洛嘉主演。女孩离离的妹妹意外死亡，一年后她与恋人及朋友到封门村探险，却看到死去妹妹的身影，怪异事件相继发生，跨年档惊悚片。",
+   "sourceName": "贵阳本地宝（跨年档片单）",
+   "sourceUrl": "https://m.gy.bendibao.com/xiuxian/80797.shtm"
   },
   {
    "title": "愤怒的小鸟3",
@@ -46,7 +45,7 @@
    "releaseDate": "2026-12-31",
    "sourceName": "中国电影报（闪电新闻转载）",
    "sourceUrl": "https://sdxw.iqilu.com/w/article/YS0yMS0xNzU1NjgzNA.html",
-   "summary": "延续「无名之辈」系列小人物叙事，义乌经营困难的灯厂与远在意大利的华人帮派被一桩跨国生意牵到一起，两边一本正经救场却越救越乱，温情荒诞、笑泪交织。",
+   "summary": "延续「无名之辈」系列小人物叙事，义乌经营困难的灯厂与远在意大利的华人帮派被一桩跨国生意牵到一起，两边一本正经救场却越救越乱，温情荒诞、笑泪交织。 据灯塔专业版数据（IT之家12月31日报道），截至12月31日18时38分本片累计票房约4480万元，暂列元旦档新片第一。",
    "title": "无名之辈：意义非凡",
    "poster": "https://hongniuzyimage.com/cover/29ad6553443a63e7fdd8b51dd4d5bb36.jpg"
   },
@@ -65,7 +64,7 @@
    "releaseDate": "2026-12-31",
    "genre": "科幻 / 史诗",
    "region": "美国",
-   "summary": "维伦纽瓦执导三部曲终章，故事在保罗掌控帝国近二十年后，昔日盟友回归、反叛阴谋四伏，他须直面统治的后果；汉斯·季默配乐，跨年档压轴大片。",
+   "summary": "维伦纽瓦执导三部曲终章，故事在保罗掌控帝国近二十年后，昔日盟友回归、反叛阴谋四伏，他须直面统治的后果；汉斯·季默配乐，跨年档压轴大片。 据灯塔专业版数据（IT之家12月31日报道），截至12月31日18时38分本片内地累计票房约4199万元，全球票房已突破4亿美元。",
    "sourceName": "澎湃新闻",
    "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311",
    "poster": "https://ku6yule.com/static/upload/image/20261209/1796789301137760.jpeg"
@@ -75,7 +74,7 @@
    "releaseDate": "2026-12-31",
    "genre": "爱情 / 公路",
    "region": "中国大陆",
-   "summary": "陈国辉执导，张艺凡、陈立农主演，改编自抗癌女孩霍九九真实故事。新婚旅行途中确诊癌症，年轻夫妻带着愿望清单踏上公路旅途，摇滚与温情并存。",
+   "summary": "陈国辉执导，张艺凡、陈立农主演，改编自抗癌女孩霍九九真实故事。新婚旅行途中确诊癌症，年轻夫妻带着愿望清单踏上公路旅途，摇滚与温情并存。 据灯塔专业版数据（IT之家12月31日报道），截至12月31日18时38分本片累计票房约3934万元，暂列元旦档新片第四。",
    "sourceName": "澎湃新闻",
    "sourceUrl": "https://m.thepaper.cn/newsDetail_forward_34606311",
    "poster": "https://www.bo55tv.com/pic.php?url=https://img2.doubanio.com/view/photo/l/public/p2936058601.jpg"
@@ -91,6 +90,15 @@
    "poster": "https://pub-f99121420c9b4779847870de956c3558.r2.dev/uploads/movies/maoyan-coming/1491730.jpg"
   },
   {
+   "title": "花谢花又开",
+   "releaseDate": "2026-12-31",
+   "genre": "剧情 / 家庭",
+   "region": "中国大陆",
+   "summary": "熙道编剧执导，宋歌、邢昀、李澍、邓钢、刘芳主演，全程在武汉蔡甸取景。结婚七年的普通夫妻在妻子突发重病后被迫在急诊病房重新并肩，熬粥、陪护、凑手术费，讲婚姻里「没话说」的困境；点映口碑黑马，12月31日全国公映。",
+   "sourceName": "360娱乐",
+   "sourceUrl": "https://yule.360.com/detail/5368617"
+  },
+  {
    "genre": "爱情 / 青春",
    "region": "中国大陆",
    "releaseDate": "2026-12-31",
@@ -99,6 +107,15 @@
    "summary": "陈飞宇、王影璐主演，改编自纵虎嗅花同名小说，由《一闪一闪亮星星》制作团队参与打造，讲暗恋与多年后回望青春，设有跨年特别场次。",
    "title": "见春天",
    "poster": "https://img.ggxue.com/m00/92/80/21fa9706b5d3fd64ab24c81554550c6c.jpg"
+  },
+  {
+   "title": "骗我一辈子",
+   "releaseDate": "2026-12-31",
+   "genre": "喜剧 / 家庭",
+   "region": "中国大陆",
+   "summary": "李力持总导演、陈元正执行导演及编剧，陈晓东、胡杏儿、吴孟达、谢天华主演。孤身抚养女儿的父亲曾用童话解释母亲的缺席，女儿信了许多年，直到母亲找到他们生活的村庄；也是吴孟达的遗作之一，跨年温情上映。",
+   "sourceName": "猫眼电影",
+   "sourceUrl": "https://m.maoyan.com/asgard/news/20457199"
   },
   {
    "genre": "悬疑 / 智斗",
@@ -119,6 +136,15 @@
    "sourceName": "红星文娱网",
    "sourceUrl": "https://www.hongxingwenyu.com/top/22710.html",
    "poster": "https://pic0.iqiyipic.com/image/20251201/66/8e/a_100705177_m_601_m2_260_360.jpg"
+  },
+  {
+   "title": "喜剧犟人",
+   "releaseDate": "2027-01-06",
+   "genre": "纪录",
+   "region": "中国大陆（艺联专线）",
+   "summary": "任长箴执导的陈佩斯纪录电影，以平缓克制的笔触记录喜剧艺术家陈佩斯舞台内外的真实工作与生活，串联他从银幕、春晚舞台到话剧舞台四十余年的艺术足迹。12月29日前后官宣定档，2027年1月6日通过全国艺术电影放映联盟专线上映。",
+   "sourceName": "徽声在线",
+   "sourceUrl": "https://ahradio.com.cn/yulenews/691922.html"
   },
   {
    "title": "无名火",
@@ -149,6 +175,15 @@
    "sourceName": "搜狐网",
    "sourceUrl": "https://www.sohu.com/a/1115773095_119778",
    "poster": "https://lain.bgm.tv/pic/cover/l/3d/b0/545502_j50xI.jpg"
+  },
+  {
+   "title": "听 风在耳后",
+   "releaseDate": "2027-01-08",
+   "genre": "动画 / 青春 / 体育",
+   "region": "中国大陆",
+   "summary": "李岩松编剧执导，改编自长春光华越野滑雪队真实故事，是首部大学生越野滑雪动画电影。少年们在雪原赛道上直面失意、收获陪伴，跌倒之后重新出发，1月8日全国公映。",
+   "sourceName": "口袋娱乐",
+   "sourceUrl": "https://www.yulekoudai.com/news/detail/id/14824.html"
   },
   {
    "title": "天使的守望",
@@ -189,6 +224,15 @@
    "summary": "香港足球题材电影，许必贤、林树健执导，林耀声、林嘉宏、袁富华主演。港超金狮队连败陷降级危机，退役多年的吴志伟临危出任代理主教练，与存有旧怨的弟弟同队迎战保级战。",
    "title": "绿茵追梦者",
    "poster": "https://www.zhongguoyule.net/static/upload/image/20261225/1798177542157261.jpg"
+  },
+  {
+   "title": "好友意思的年会呀",
+   "releaseDate": "2027-01-09",
+   "genre": "喜剧 / 互动影综",
+   "region": "中国大陆",
+   "summary": "儒意电影出品，王海龙执导，小沈阳、张予曦、林一、姚琛、彭昱畅、彭冠英、潘斌龙组成「年会搭子团」赴哈尔滨。国内首创院线互动影综，观众可通过手机与银幕内容实时互动，定档1月9日。",
+   "sourceName": "2027年中国大陆电影作品列表",
+   "sourceUrl": "https://zh.wikipedia.org/wiki/2027%E5%B9%B4%E4%B8%AD%E5%9C%8B%E5%A4%A7%E9%99%B8%E9%9B%BB%E5%BD%B1%E4%BD%9C%E5%93%81%E5%88%97%E8%A1%A8"
   },
   {
    "title": "暮光之城全系列（五部连映）",
@@ -291,6 +335,42 @@
    "poster": "https://media.grabticks.com/programdy_dd1d26b4-2457-4694-90c8-0bc023cc5484__.jpg"
   },
   {
+   "title": "无名女孩",
+   "releaseDate": "2027-01-23",
+   "genre": "剧情 / 成长",
+   "region": "中国大陆 / 法国",
+   "summary": "邹静编剧执导，李庚希、沈佳妮、祖峰、曹若凡主演。女孩从6岁到18岁辗转三个家庭、不断被改名，寻找自己的身份与归属；曾在戛纳电影节导演双周（影评人周）首映并获奖，1月23日全国公映，法国1月27日上映。",
+   "sourceName": "2027年中国大陆电影作品列表",
+   "sourceUrl": "https://zh.wikipedia.org/wiki/2027%E5%B9%B4%E4%B8%AD%E5%9C%8B%E5%A4%A7%E9%99%B8%E9%9B%BB%E5%BD%B1%E4%BD%9C%E5%93%81%E5%88%97%E8%A1%A8"
+  },
+  {
+   "title": "The Rescue（暂译：营救）",
+   "releaseDate": "2027-01-29",
+   "genre": "西部 / 惊悚",
+   "region": "美国（北美上映）",
+   "summary": "波西·庞奇罗利执导，布兰登·斯克莱纳、乔什·卢卡斯、乔什·杜哈明主演。前牛仔竞技选手的女儿被绑架索要赎金，他带着女儿的爱犬踏上寻女之路。派拉蒙定档1月29日北美院线上映，内地档期待定。",
+   "sourceName": "Boxoffice Pro",
+   "sourceUrl": "https://www.boxofficepro.com/long-range-forecast-slayground-the-rescue-close-out-january-2027/"
+  },
+  {
+   "title": "Visitation（暂译：探访）",
+   "releaseDate": "2027-01-29",
+   "genre": "恐怖 / 惊悚",
+   "region": "美国（北美上映）",
+   "summary": "尼古拉斯·佩谢执导，奥利维亚·库克、伊斯拉·约翰斯顿、阿飞·艾伦主演。少女被送进偏僻的女子修道院，修女伯纳黛特坚信她被上帝选中，守护渐成危险的执念。狮门影业定档1月29日北美有限上映，内地档期待定。",
+   "sourceName": "Parade",
+   "sourceUrl": "https://parade.com/celebrities/olivia-cooke-house-of-the-dragon-visitation-horror-movie"
+  },
+  {
+   "title": "鬼见愁",
+   "releaseDate": "2027-02-04",
+   "genre": "黑帮 / 爱情",
+   "region": "中国台湾",
+   "summary": "杜汶泽自编自导，范少勳、林映唯、黄冠智、蓝苇华主演，黄秋生特别演出。重现1980年代台湾黑帮江湖，枪击要犯连来顺的狂放与浪漫，定档2027年2月4日小年夜全台上映，内地档期待定。",
+   "sourceName": "商传媒（台湾邮报）",
+   "sourceUrl": "http://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTDRxPh7x"
+  },
+  {
    "title": "Ice Age: Boiling Point（冰河世纪系列新作）",
    "releaseDate": "2027-02-05",
    "genre": "动画 / 家庭",
@@ -299,6 +379,24 @@
    "sourceName": "CineMixtape",
    "sourceUrl": "https://cinemixtape.com/movies-coming-in-2027/",
    "poster": "https://image.tmdb.org/t/p/w500/c2Su2m0RpnLiFi0N0rskwrNkEBm.jpg"
+  },
+  {
+   "title": "Karōshi（暂译：过劳死）",
+   "releaseDate": "2027-02-05",
+   "genre": "动作 / 惊悚",
+   "region": "美国（北美上映）",
+   "summary": "高志·多舍尔编剧执导，《疾速追杀》导演查德·斯塔赫斯基参与制片，刘台午、辛西娅·埃里沃、吉安卡洛·埃斯波西托主演。近未来曼哈顿企业忠诚凌驾一切，神秘外来者在一名员工死亡后潜入强势公司，揭开其暴力体系。狮门影业定档2月5日北美院线上映（由1月29日顺延一周），内地档期待定。",
+   "sourceName": "Movie Insider",
+   "sourceUrl": "https://www.movieinsider.com/movies/february/2027/5"
+  },
+  {
+   "title": "Remain（暂译：留）",
+   "releaseDate": "2027-02-05",
+   "genre": "超自然 / 爱情 / 惊悚",
+   "region": "美国（北美上映）",
+   "summary": "M·奈特·沙马兰执导，改编自他与尼古拉斯·斯帕克斯合著小说，杰克·吉伦哈尔、菲比·黛内芙主演。失去姐姐、饱受抑郁困扰的建筑师前往科德角设计夏日住宅，遇见神秘女子并卷入小镇谜团。华纳定档2月5日北美上映，内地档期待定。",
+   "sourceName": "Polygon",
+   "sourceUrl": "https://www.polygon.com/m-night-shyamalan-remain-movie-nicholas-sparks-2027"
   },
   {
    "genre": "喜剧",
@@ -324,11 +422,20 @@
    "genre": "动画 / 家庭",
    "region": "中国大陆",
    "releaseDate": "2027-02-06",
-   "sourceName": "徽声在线",
-   "sourceUrl": "https://m.ahradio.com.cn/yulenews/667260.html",
-   "summary": "《熊出没》系列第13部，连续锁定春节档。熊二与熊大争吵离家后发现哥哥神秘失踪，与神秘少女吉拉踏上寻兄之旅。",
+   "sourceName": "IT之家",
+   "sourceUrl": "https://www.ithome.com/1/049/178.htm",
+   "summary": "《熊出没》系列第13部新春电影，瞿才佳、马康杰执导，张秉君、张伟、谭笑配音。12月29日发布定档预告与海报，正式官宣2027年2月6日大年初一上映：熊二醒来被告知熊大已离开十年，寻兄途中发现熊大化身顶流歌手、似乎不愿回到狗熊岭。",
    "title": "熊出没·我们",
    "poster": "https://www.2vm3.com/assets/brands/xiongchumo.jpg"
+  },
+  {
+   "title": "食住上",
+   "releaseDate": "2027-02-06",
+   "genre": "喜剧 / 美食",
+   "region": "中国香港",
+   "summary": "英皇电影贺岁片，罗耀辉执导、陈茂贤监制，蔡卓妍、林峯领衔主演，朱栢康、胡定欣、何启华等参演。拥有「金舌头」的食评家意外失去味觉，在暖男厨师陪伴下展开寻味之旅，定档大年初一（2月6日）香港上映，内地档期待定。",
+   "sourceName": "明周",
+   "sourceUrl": "https://www.mpweekly.com/entertainment/article/蔡卓妍林峯合演賀歲片《食住上》-展開尋找味覺之"
   },
   {
    "title": "纳尼亚：魔法师的外甥",
@@ -349,7 +456,16 @@
    "sourceName": "2027年中国大陆电影作品列表",
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Chinese_films_of_2027",
    "poster": "https://pic4.iqiyipic.com/image/20240904/ec/14/v_177918406_m_601_m4_260_360.webp"
+  },
+  {
+   "title": "Animal Friends（暂译：动物朋友）",
+   "releaseDate": "待定",
+   "genre": "喜剧 / 动画",
+   "region": "美国（北美上映）",
+   "summary": "彼得·阿滕西奥执导，瑞恩·雷诺兹、杰森·莫玛为两只逃亡动物配音，奥布瑞·普拉扎等参演，真人动画混合的R级公路喜剧。原定1月22日北美上映，12月下旬华纳将其撤出档期，新档期待定，内地档期待定。",
+   "sourceName": "Collider",
+   "sourceUrl": "https://collider.com/warner-bros-removes-ryan-reynolds-animal-friends-release-schedule/"
   }
  ],
- "updatedAt": "2026-12-29"
+ "updatedAt": "2027-01-01"
 }
