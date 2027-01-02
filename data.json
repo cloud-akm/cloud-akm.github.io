@@ -1,6 +1,174 @@
 {
- "updatedAt": "2027-01-01 20:45",
+ "updatedAt": "2027-01-02 08:21",
  "deals": [
+  {
+   "id": 463,
+   "product": "腾讯WorkBuddy",
+   "title": "WorkBuddy限免DeepSeek-V4.1-Flash与GLM-5.3-Flash至1月14日",
+   "benefit": "国内版与国际版客户端内两款Flash模型调成0.00x倍率限时免费，叠加Hy4.1 Flash限免至1月31日；体验版每月500积分，新用户登录另送2000积分。",
+   "category": "ai_member",
+   "grade": "A",
+   "originalPrice": null,
+   "conditions": "2026年12月31日至2027年1月14日；仅客户端内生效、无外部免费API；每日免费额度有上限，用满冷却或扣积分；免领券、不要求先买会员，绑卡要求未核实。",
+   "claimUrl": "https://www.workbuddy.cn",
+   "requiresCard": "unknown",
+   "requiresRealname": "unknown",
+   "autoRenew": "unknown",
+   "regionLimit": null,
+   "newUserOnly": "no",
+   "verified": false,
+   "permanent": false,
+   "expiresAt": "2027-01-14T15:59:00.000Z",
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "模真真引官方定价页与客户端实测（2027-01-02）"
+  },
+  {
+   "id": 464,
+   "product": "豆包工作",
+   "title": "豆包教师认证免费送6个月专属会员至1月31日",
+   "benefit": "全国认证教师免费领按月发放的6个月教师专属会员，官方标注累计价值超1000元，含每月68元标准套餐等价额度与超百元音视频创作包。",
+   "category": "ai_member",
+   "grade": "B",
+   "originalPrice": null,
+   "conditions": "仅限持教师资格证并完成资质认证者，2027年1月31日前认证；需填姓名身份证并上传教师资质，审核后去豆包电脑版领取；绑卡与自动续费未核实。",
+   "claimUrl": "https://www.doubao.com",
+   "requiresCard": "unknown",
+   "requiresRealname": "yes",
+   "autoRenew": "unknown",
+   "regionLimit": null,
+   "newUserOnly": "unknown",
+   "verified": false,
+   "permanent": false,
+   "expiresAt": "2027-01-31T15:59:00.000Z",
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "模真真引豆包教育官方活动页（2026-12-22）"
+  },
+  {
+   "id": 465,
+   "product": "InstaBox",
+   "title": "InstaBox免费4核8G云电脑免绑卡",
+   "benefit": "免费档1台4 vCPU/8 GiB内存/20 GiB磁盘Linux云电脑，每月100GB出站流量，可选浏览器、安卓等模板，带图形桌面。",
+   "category": "server",
+   "grade": "A",
+   "originalPrice": null,
+   "conditions": "Google或GitHub登录注册，免绑卡；闲置30分钟自动暂停，单次运行约2到8小时，不适合常驻服务器；国内直连未核实。",
+   "claimUrl": "https://instabox.sh",
+   "requiresCard": "no",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": "国内直连未核实",
+   "newUserOnly": "unknown",
+   "verified": false,
+   "permanent": true,
+   "expiresAt": null,
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "小众软件实测（2026-11）"
+  },
+  {
+   "id": 466,
+   "product": "Freestyle",
+   "title": "Freestyle免费档每月200核时云虚拟机",
+   "benefit": "免费档每月200 vCPU小时、400 GiB内存小时、60000 GiB存储小时与50GB流量，单台最高4核8G/32G，最多同时10台，支持Docker与SSH。",
+   "category": "server",
+   "grade": "B",
+   "originalPrice": null,
+   "conditions": "官方定价页核实：免费档额度为硬上限，用完停机至下月重置不超额扣费；4核满开约50小时/月；绑卡要求说法不一，未核实，注册时看清页面。",
+   "claimUrl": "https://freestyle.sh/pricing",
+   "requiresCard": "unknown",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": "国内直连未核实",
+   "newUserOnly": "unknown",
+   "verified": true,
+   "permanent": true,
+   "expiresAt": null,
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "Freestyle官方定价页（2027-01-02核实）"
+  },
+  {
+   "id": 467,
+   "product": "does.software",
+   "title": "does.software免费子域名带邮件转发免绑卡",
+   "benefit": "免费领1个yourname.does.software子域名做跳转入口，含2条路径规则、1个邮件转发地址与7天点击统计，官网称Free forever。",
+   "category": "domain_hosting",
+   "grade": "C",
+   "originalPrice": null,
+   "conditions": "免绑卡，确认邮箱即可；每45天需一键免费续期，停续保留3天后回收；不能改NS托管Cloudflare，跳转有3.5秒提示页；新站运营方不明，敏感内容勿放。",
+   "claimUrl": "https://does.software/",
+   "requiresCard": "no",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": null,
+   "newUserOnly": "unknown",
+   "verified": false,
+   "permanent": false,
+   "expiresAt": null,
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "心海漪澜官网只读核实（2027-01-01）"
+  },
+  {
+   "id": 468,
+   "product": "恩语",
+   "title": "恩语新用户免费领30天高级会员至1月20日",
+   "benefit": "填邮箱收兑换码，免费领30天高级会员：无限AI回复、无限生成经文图、导出备份与文本朗读。",
+   "category": "platform_member",
+   "grade": "C",
+   "originalPrice": null,
+   "conditions": "仅限新用户每人一次，活动至2027年1月20日，兑换后30天有效；官方明示无需信用卡、无需订阅，到期自动回免费版不扣费；安卓版可用性未核实。",
+   "claimUrl": "https://grace-word.com/promo/zh-cn",
+   "requiresCard": "no",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": null,
+   "newUserOnly": "yes",
+   "verified": true,
+   "permanent": false,
+   "expiresAt": "2027-01-20T15:59:00.000Z",
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "恩语官方活动页（2027-01-02核实）"
+  },
+  {
+   "id": 469,
+   "product": "无畏契约手游",
+   "title": "无畏契约手游开年狂欢1月2日开：登录送卡面签到领20R点枪皮",
+   "benefit": "手游开年福利狂欢1月2日开启：登录送「看镜头」卡面，签到6天开盲盒必得20R点，标配/戍卫枪械皮肤二选一，另有冬之语卡面、称号与双倍加分。",
+   "category": "promo_code",
+   "grade": "B",
+   "originalPrice": null,
+   "conditions": "国服手游活动，与端游账号福利不互通；签到别中断，抽满5次必得全部奖励；活动截止时间未核实，以游戏内活动页为准。",
+   "claimUrl": "https://sina.cn/news/detail/5380077200344041.html",
+   "requiresCard": "no",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": "国服手游",
+   "newUserOnly": "no",
+   "verified": false,
+   "permanent": false,
+   "expiresAt": null,
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "游侠网/新浪活动汇总（2026-12-31）"
+  },
+  {
+   "id": 470,
+   "product": "王者荣耀",
+   "title": "王者荣耀林俊杰限时语音1月1日至14日登录免费领",
+   "benefit": "活动期间登录游戏免费领取林俊杰限时语音（含特别版《江南》相关台词）；拥有王昭君「梦江南」皮肤者还可在无双祈愿兑换商店免费兑换林俊杰静态签名。",
+   "category": "promo_code",
+   "grade": "C",
+   "originalPrice": null,
+   "conditions": "国服活动，2027年1月1日至1月14日登录参与领取，无需拥有皮肤；静态签名需先拥有梦江南皮肤（付费抽取，非必领）。",
+   "claimUrl": "https://k.sina.com.cn/article_7879923021_1d5ae154d06801s531.html",
+   "requiresCard": "no",
+   "requiresRealname": "unknown",
+   "autoRenew": "no",
+   "regionLimit": "国服",
+   "newUserOnly": "no",
+   "verified": false,
+   "permanent": false,
+   "expiresAt": "2027-01-14T15:59:00.000Z",
+   "firstSeenAt": "2027-01-02T00:01:30.475Z",
+   "sourceName": "新浪活动说明汇总（2027-01-01）"
+  },
   {
    "id": 460,
    "product": "Today AI",
@@ -21,27 +189,6 @@
    "expiresAt": null,
    "firstSeenAt": "2027-01-01T11:58:57.347Z",
    "sourceName": "Today AI官网横幅（2027-01-01核实）"
-  },
-  {
-   "id": 461,
-   "product": "帕克",
-   "title": "帕克新年见面礼10000积分今晚24点截止",
-   "benefit": "新老用户在活动页手动领取10000积分，每人限领一次，无需购买礼包，元旦当天注册也可领。",
-   "category": "ai_member",
-   "grade": "C",
-   "originalPrice": null,
-   "conditions": "北京时间2027年1月2日00:00截止，须在活动页手动领取；绑卡要求未核实；积分价值与有效期以站内显示为准。",
-   "claimUrl": "https://pake-app.com/activities/new-year",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": null,
-   "newUserOnly": "no",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T16:00:00.000Z",
-   "firstSeenAt": "2027-01-01T11:58:57.347Z",
-   "sourceName": "帕克官方活动页（2027-01-01）"
   },
   {
    "id": 462,
@@ -83,7 +230,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2027-01-01T03:59:08.470Z",
-   "sourceName": "线报局对照官方核验（2026-12-30）"
+   "sourceName": "羊毛线报局对照官方核验（2026-12-30）"
   },
   {
    "id": 454,
@@ -188,7 +335,7 @@
    "permanent": false,
    "expiresAt": "2027-01-06T00:00:00.000Z",
    "firstSeenAt": "2027-01-01T03:59:08.470Z",
-   "sourceName": "AI福利日报引官方原文"
+   "sourceName": "AI薅羊毛日报引官方原文"
   },
   {
    "id": 459,
@@ -461,7 +608,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-31T03:58:56.213Z",
-   "sourceName": "线报局对照官方核验"
+   "sourceName": "羊毛线报局对照官方核验"
   },
   {
    "id": 433,
@@ -503,7 +650,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-31T00:01:44.143Z",
-   "sourceName": "线报局核验（2026-12-18）"
+   "sourceName": "羊毛线报局核验（2026-12-18）"
   },
   {
    "id": 435,
@@ -525,27 +672,6 @@
    "expiresAt": "2027-01-04T15:59:00.000Z",
    "firstSeenAt": "2026-12-31T00:01:44.143Z",
    "sourceName": "星期八线报站（2026-12-30）"
-  },
-  {
-   "id": 431,
-   "product": "WiseCleaner",
-   "title": "WiseCleaner圣诞赠送最后两轮：照片修复+压缩软件1年",
-   "benefit": "圣诞活动最后两轮免费领Windows正版软件：12月28-30日Picture Doctor（修复损坏JPEG/PSD照片，离线可用）；12月31日-2027年1月2日Geekersoft Compressor一年期授权（批量压缩文件）。",
-   "category": "software_license",
-   "grade": "B",
-   "originalPrice": null,
-   "conditions": "从本文内官方活动页入口进入，分享后填Email领取；Picture Doctor须2027-01-30前激活，Compressor须2027-01-31前激活；仅Windows；换档确切时间以官方为准。",
-   "claimUrl": "https://czyleo.com/wisecleaner-final-software-giveaway",
-   "requiresCard": "no",
-   "requiresRealname": "unknown",
-   "autoRenew": "no",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": true,
-   "permanent": false,
-   "expiresAt": "2027-01-02T00:00:00.000Z",
-   "firstSeenAt": "2026-12-30T11:59:47.392Z",
-   "sourceName": "WiseCleaner官方活动页/獅心瘋查核2026-12-29"
   },
   {
    "id": 430,
@@ -1070,7 +1196,7 @@
    "permanent": false,
    "expiresAt": "2027-01-31T15:59:00.000Z",
    "firstSeenAt": "2026-12-29T04:00:04.015Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 368,
@@ -1217,7 +1343,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-29T04:00:04.015Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 376,
@@ -1785,27 +1911,6 @@
    "expiresAt": null,
    "firstSeenAt": "2026-12-29T00:06:54.685Z",
    "sourceName": "blog.8ooc.cn"
-  },
-  {
-   "id": 329,
-   "product": "Sybil",
-   "title": "Sybil免费至2027年1月1日",
-   "benefit": "Sybil当前免费，免费期至2027年1月1日09:00 PT，之后无免费档。",
-   "category": "api_token",
-   "grade": "B",
-   "originalPrice": null,
-   "conditions": "片段称模型目录已由110个缩至75个，试用ID仍列出。",
-   "claimUrl": "https://dailytokenshow.com/reports/2026-12-28/",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T17:00:00.000Z",
-   "firstSeenAt": "2026-12-29T00:06:54.685Z",
-   "sourceName": "Daily Token Show"
   },
   {
    "id": 330,
@@ -2648,27 +2753,6 @@
    "sourceName": "Lanmao AI"
   },
   {
-   "id": 295,
-   "product": "Sybil",
-   "title": "Sybil免费使用至2027年1月1日",
-   "benefit": "免费期至2027年1月1日09:00（PT），目录约75个模型，之后无免费层",
-   "category": "ai_member",
-   "grade": "B",
-   "originalPrice": null,
-   "conditions": "片段未注明注册与绑卡要求；免费期结束后不再提供免费层",
-   "claimUrl": "https://dailytokenshow.com/reports/2026-12-28/",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T17:00:00.000Z",
-   "firstSeenAt": "2026-12-28T12:03:20.593Z",
-   "sourceName": "Daily Token Show"
-  },
-  {
    "id": 296,
    "product": "Munito AI",
    "title": "Munito AI每模型每天1M-4M免费Token",
@@ -3068,27 +3152,6 @@
    "sourceName": "NRITHER"
   },
   {
-   "id": 317,
-   "product": "王者荣耀",
-   "title": "王者荣耀国际服全英雄免费试用至1月1日",
-   "benefit": "Honor of Kings全英雄免费试用至2027年1月1日；玄策皮肤可领取至12月30日（领取方式片段未注明）",
-   "category": "free_game",
-   "grade": "B",
-   "originalPrice": null,
-   "conditions": "国际服活动，登录及活动页领取以游戏内为准；玄策皮肤12月30日截止",
-   "claimUrl": "https://maxcrit.com/news/honor-of-kings-super-spark-day-free-liang-legend-of-hei-skins",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": "国际服",
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T15:59:00.000Z",
-   "firstSeenAt": "2026-12-28T12:03:20.593Z",
-   "sourceName": "MaxCrit"
-  },
-  {
    "id": 318,
    "product": "无畏契约",
    "title": "无畏契约新账号30位英雄7天免费游玩",
@@ -3296,7 +3359,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-28T04:00:38.571Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 244,
@@ -4202,27 +4265,6 @@
    "sourceName": "LootKiwi Epic汇总"
   },
   {
-   "id": 230,
-   "product": "Epic Games",
-   "title": "Epic移动端免费领《Calico》，至2027年1月1日",
-   "benefit": "iOS/Android版免费入库",
-   "category": "free_game",
-   "grade": "C",
-   "originalPrice": null,
-   "conditions": "Epic移动端领取，国区iOS可能无App，安卓可用",
-   "claimUrl": "https://hal51.click/game/giveaway-summary",
-   "requiresCard": "no",
-   "requiresRealname": "unknown",
-   "autoRenew": "no",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T15:59:00.000Z",
-   "firstSeenAt": "2026-12-28T00:46:11.333Z",
-   "sourceName": "日文免费配布汇总"
-  },
-  {
    "id": 231,
    "product": "STOVE",
    "title": "STOVE免费领《Beneath the World Tree》，至2027年1月5日",
@@ -4535,7 +4577,7 @@
    "permanent": false,
    "expiresAt": "2027-01-31T15:59:00.000Z",
    "firstSeenAt": "2026-12-27T00:04:04.169Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 161,
@@ -4767,27 +4809,6 @@
    "expiresAt": "2027-01-17T15:59:00.000Z",
    "firstSeenAt": "2026-12-27T00:04:04.169Z",
    "sourceName": "InSteppe Academy"
-  },
-  {
-   "id": 175,
-   "product": "Word Atlas",
-   "title": "Word Atlas 兑换码 WORDATLAS3 免费领 3 天 Pro",
-   "benefit": "官方节日码 WORDATLAS3 在 App Store 兑换 3 天完整 Pro，活动至 2027 年 1 月 1 日",
-   "category": "promo_code",
-   "grade": "B",
-   "originalPrice": null,
-   "conditions": "iPhone 上在 App Store 输入兑换码 WORDATLAS3",
-   "claimUrl": "https://api.billswise.cn/app/en/christmas-eve-2026-gift-pass-iphone-word-atlas/",
-   "requiresCard": "unknown",
-   "requiresRealname": "unknown",
-   "autoRenew": "unknown",
-   "regionLimit": null,
-   "newUserOnly": "unknown",
-   "verified": false,
-   "permanent": false,
-   "expiresAt": "2027-01-01T15:59:00.000Z",
-   "firstSeenAt": "2026-12-27T00:04:04.169Z",
-   "sourceName": "Word Atlas"
   },
   {
    "id": 176,
@@ -6362,7 +6383,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-26T17:43:32.303Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 60,
@@ -6383,7 +6404,7 @@
    "permanent": false,
    "expiresAt": null,
    "firstSeenAt": "2026-12-26T17:43:32.303Z",
-   "sourceName": "AI福利实测"
+   "sourceName": "AI薅羊毛实测"
   },
   {
    "id": 61,
